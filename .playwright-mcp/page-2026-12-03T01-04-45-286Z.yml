@@ -1,0 +1,245 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link "YourSafePlace.pe YourSafePlace.pe" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+        - img "YourSafePlace.pe" [ref=e5]
+        - generic [ref=e6]: YourSafePlace.pe
+      - generic [ref=e7]:
+        - link "Sobre Mí" [ref=e8] [cursor=pointer]:
+          - /url: "#presentacion"
+        - link "Agendar Cita" [ref=e9] [cursor=pointer]:
+          - /url: "#agendamiento"
+        - link "💬 WhatsApp" [ref=e10] [cursor=pointer]:
+          - /url: https://wa.me/51924368333
+      - generic [ref=e12]:
+        - button "ES" [ref=e13] [cursor=pointer]
+        - button "EN" [ref=e14] [cursor=pointer]
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - paragraph [ref=e19]: Psic. Fátima Escudero · Especialista en TCC, Terapia de Pareja y Familia
+      - heading "Tu espacio seguro para sanar" [level=1] [ref=e20]
+      - paragraph [ref=e21]: Te acompaño en un proceso terapéutico basado en evidencia, con calidez humana y sin juicios. Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad, o modalidad virtual por videollamada para todo el Perú y el extranjero.
+      - generic [ref=e22]:
+        - generic [ref=e23]: Trastorno Límite de la Personalidad (TLP)
+        - generic [ref=e24]: Ansiedad · Depresión · Bipolaridad
+        - generic [ref=e25]: Desregulación y dependencia emocional
+        - generic [ref=e26]: Trauma psicológico y estrés postraumático
+        - generic [ref=e27]: Secuelas de abuso psicológico y trauma relacional
+        - generic [ref=e28]: Dificultades de pareja y familiares
+        - generic [ref=e29]: Conductas adictivas y límites afectivos
+      - generic [ref=e30]:
+        - text: 💡
+        - strong [ref=e31]: "Servicios disponibles:"
+        - text: Sesiones de 60 minutos individuales (S/. 150) y de pareja (S/. 180), además de packs terapéuticos individuales con tarifa reducida.
+      - link "📅 Agenda tu Sesión" [ref=e32] [cursor=pointer]:
+        - /url: "#agendamiento"
+    - img "Psicóloga Fátima Escudero" [ref=e35]
+  - generic [ref=e39]:
+    - generic [ref=e40]: 🌎 ¿Desde qué país nos consultas?
+    - combobox "🌎 ¿Desde qué país nos consultas?" [ref=e41] [cursor=pointer]:
+      - option "🇵🇪 Perú" [selected]
+      - option "🌍 Extranjero"
+    - paragraph [ref=e42]: Mostrando horarios en hora oficial de Perú (Lima · GMT-5)
+  - generic [ref=e45]:
+    - generic [ref=e46]:
+      - generic [ref=e47]: "1"
+      - heading "Modalidad y Selección de Terapia" [level=2] [ref=e48]
+    - generic [ref=e49]:
+      - generic [ref=e50] [cursor=pointer]:
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - text: 🏢
+            - generic [ref=e54]: Presencial en Consultorio
+          - generic [ref=e55]: Lima
+        - paragraph [ref=e56]: Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad
+      - generic [ref=e57] [cursor=pointer]:
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - text: 💻
+            - generic [ref=e61]: Virtual por Videollamada
+          - generic [ref=e62]: Meet / Zoom
+        - paragraph [ref=e63]: Sesión online para Lima, provincias de Perú y pacientes en el extranjero.
+    - generic [ref=e64]: "Selecciona la Terapia o Paquete:"
+    - generic [ref=e65]:
+      - generic [ref=e66] [cursor=pointer]:
+        - generic [ref=e67]:
+          - heading "Terapia Individual" [level=4] [ref=e69]
+          - generic [ref=e70]: S/. 150.00
+        - generic [ref=e71]: Sesión de 60 minutos
+      - generic [ref=e72] [cursor=pointer]:
+        - generic [ref=e73]:
+          - heading "Terapia de Pareja" [level=4] [ref=e75]
+          - generic [ref=e76]: S/. 180.00
+        - generic [ref=e77]: Sesión de 60 minutos
+      - generic [ref=e78] [cursor=pointer]:
+        - generic [ref=e79]:
+          - heading "Pack 4 Sesiones Individuales" [level=4] [ref=e81]
+          - generic [ref=e82]: S/. 500.00
+        - generic [ref=e83]: 4 sesiones de 60 min (Ahorro S/. 100)
+    - generic [ref=e85]:
+      - generic [ref=e86]: "2"
+      - heading "Fecha y Horario de la Sesión" [level=2] [ref=e87]
+      - generic [ref=e88]:
+        - generic [ref=e89]: Disponible
+        - generic [ref=e92]: Ocupado
+        - generic [ref=e95]: Cerrado
+    - generic [ref=e98]:
+      - generic [ref=e99]:
+        - generic [ref=e100]:
+          - button "Mes anterior" [ref=e101] [cursor=pointer]: ‹
+          - heading "Diciembre 2026" [level=3] [ref=e102]
+          - button "Mes siguiente" [ref=e103] [cursor=pointer]: ›
+        - generic [ref=e104]:
+          - generic [ref=e105]: Lun
+          - generic [ref=e106]: Mar
+          - generic [ref=e107]: Mié
+          - generic [ref=e108]: Jue
+          - generic [ref=e109]: Vie
+          - generic [ref=e110]: Sáb
+          - generic [ref=e111]: Dom
+          - generic [ref=e113]: "1"
+          - generic [ref=e115] [cursor=pointer]:
+            - generic [ref=e116]: "2"
+            - generic [ref=e117]: Hoy
+          - generic [ref=e118] [cursor=pointer]: "3"
+          - generic [ref=e120] [cursor=pointer]: "4"
+          - generic [ref=e122]:
+            - generic [ref=e123]: "5"
+            - generic [ref=e124]: Cerrado
+          - generic [ref=e125]:
+            - generic [ref=e126]: "6"
+            - generic [ref=e127]: Cerrado
+          - generic [ref=e128] [cursor=pointer]: "7"
+          - generic [ref=e130] [cursor=pointer]: "8"
+          - generic [ref=e132] [cursor=pointer]: "9"
+          - generic [ref=e134] [cursor=pointer]: "10"
+          - generic [ref=e136] [cursor=pointer]: "11"
+          - generic [ref=e138]:
+            - generic [ref=e139]: "12"
+            - generic [ref=e140]: Cerrado
+          - generic [ref=e141]:
+            - generic [ref=e142]: "13"
+            - generic [ref=e143]: Cerrado
+          - generic [ref=e144] [cursor=pointer]: "14"
+          - generic [ref=e146] [cursor=pointer]: "15"
+          - generic [ref=e148] [cursor=pointer]: "16"
+          - generic [ref=e150] [cursor=pointer]: "17"
+          - generic [ref=e152] [cursor=pointer]: "18"
+          - generic [ref=e154]:
+            - generic [ref=e155]: "19"
+            - generic [ref=e156]: Cerrado
+          - generic [ref=e157]:
+            - generic [ref=e158]: "20"
+            - generic [ref=e159]: Cerrado
+          - generic [ref=e160] [cursor=pointer]: "21"
+          - generic [ref=e162] [cursor=pointer]: "22"
+          - generic [ref=e164] [cursor=pointer]: "23"
+          - generic [ref=e166] [cursor=pointer]: "24"
+          - generic [ref=e168] [cursor=pointer]: "25"
+          - generic [ref=e170]:
+            - generic [ref=e171]: "26"
+            - generic [ref=e172]: Cerrado
+          - generic [ref=e173]:
+            - generic [ref=e174]: "27"
+            - generic [ref=e175]: Cerrado
+          - generic [ref=e176] [cursor=pointer]: "28"
+          - generic [ref=e178] [cursor=pointer]: "29"
+          - generic [ref=e180] [cursor=pointer]: "30"
+          - generic [ref=e182] [cursor=pointer]: "31"
+        - paragraph [ref=e184]: "* Atención de Lunes a Viernes. Fines de semana y fechas pasadas no están disponibles."
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - generic [ref=e187]: HORARIOS DISPONIBLES (60 MIN)
+          - generic [ref=e188]: —
+        - generic [ref=e189]: Haz clic en un día del calendario a la izquierda para ver los horarios disponibles.
+        - generic [ref=e190]: Haz clic en un día del calendario a la izquierda para ver los horarios disponibles.
+        - generic [ref=e192]:
+          - text: "Horario seleccionado:"
+          - strong [ref=e193]: —
+    - generic [ref=e195]:
+      - generic [ref=e196]: "3"
+      - heading "Datos de Contacto del Paciente" [level=2] [ref=e197]
+    - generic [ref=e199]:
+      - generic [ref=e200]:
+        - generic [ref=e201]: Nombres y Apellidos *
+        - textbox "Nombres y Apellidos *" [ref=e202]:
+          - /placeholder: "Ej: Mariana Ramos Salazar"
+        - generic [ref=e203]: Solo letras y espacios (sin números ni caracteres especiales)
+      - generic [ref=e204]:
+        - generic [ref=e205]: DNI / Documento de Identidad *
+        - textbox "DNI / Documento de Identidad *" [ref=e206]:
+          - /placeholder: "Ej: 72849102"
+        - generic [ref=e207]: Solo números (máximo 10 dígitos)
+      - generic [ref=e208]:
+        - generic [ref=e209]: WhatsApp de Contacto *
+        - textbox "WhatsApp de Contacto *" [ref=e210]:
+          - /placeholder: "Ej: 924123456"
+        - generic [ref=e211]: Solo números
+      - generic [ref=e212]:
+        - generic [ref=e213]: Correo Electrónico *
+        - textbox "Correo Electrónico *" [ref=e214]:
+          - /placeholder: "Ej: mariana@correo.com"
+        - generic [ref=e215]: Alfanumérico seguro (@ y .)
+    - generic [ref=e217]:
+      - generic [ref=e218]: "4"
+      - heading "Información de Abono y Confirmación" [level=2] [ref=e219]
+    - generic [ref=e220]:
+      - generic [ref=e221]:
+        - generic [ref=e222]: INVERSIÓN POR SESIÓN TERAPÉUTICA
+        - generic [ref=e223]: S/. 150.00
+        - generic [ref=e224]: Terapia Individual (Sesión de 60 minutos · Psic. Fátima Escudero)
+      - generic [ref=e225]: 🏢 Presencial (Lima) Selecciona fecha y hora
+    - generic [ref=e226]: "💳 Cuentas de pago autorizadas para sesión terapéutica:"
+    - generic [ref=e227]:
+      - generic [ref=e228]:
+        - generic [ref=e229]:
+          - generic [ref=e230]: Yape
+          - img "Yape" [ref=e231]
+        - generic [ref=e232]:
+          - generic [ref=e233]: "960741317"
+          - button "📋 Copiar" [ref=e234] [cursor=pointer]
+        - generic [ref=e235]: "Solo se acepta pago en Yape · Titular: Fátima Escudero"
+      - generic [ref=e236]:
+        - generic [ref=e237]:
+          - generic [ref=e238]: BCP Soles
+          - img "BCP Soles" [ref=e239]
+        - generic [ref=e240]:
+          - generic [ref=e241]: "19473121367065"
+          - button "📋 Copiar" [ref=e242] [cursor=pointer]
+        - generic [ref=e243]: "CCI: 00219417312136706595"
+      - generic [ref=e244]:
+        - generic [ref=e245]:
+          - generic [ref=e246]: BBVA Soles
+          - img "BBVA Soles" [ref=e247]
+        - generic [ref=e248]:
+          - generic [ref=e249]: 0011-0814-0237429708
+          - button "📋 Copiar" [ref=e250] [cursor=pointer]
+        - generic [ref=e251]: "CCI: 01181400023742970819"
+    - generic [ref=e252]:
+      - heading "📎 Adjuntar Fotografía o Captura del Pago *" [level=4] [ref=e253]
+      - paragraph [ref=e254]: Sube el comprobante de abono para que Fátima lo verifique y valide tu cita.
+      - generic [ref=e255]:
+        - button "📁 Seleccionar archivo de pago" [ref=e256] [cursor=pointer]:
+          - text: 📁
+          - generic [ref=e257]: Seleccionar archivo de pago
+        - generic [ref=e258]: Sin adjuntar
+    - button "📱 Solicitar Cita & Enviar Comprobante por WhatsApp" [disabled] [ref=e259]:
+      - text: 📱
+      - generic [ref=e260]: Solicitar Cita & Enviar Comprobante por WhatsApp
+    - paragraph [ref=e261]: "* Para habilitar el envío, debes adjuntar primero la foto o captura de tu comprobante de abono arriba. Atención estrictamente confidencial bajo secreto profesional."
+  - contentinfo [ref=e262]:
+    - generic [ref=e263]:
+      - generic [ref=e264]:
+        - generic [ref=e265]:
+          - heading "YourSafePlace.pe" [level=4] [ref=e266]
+          - paragraph [ref=e267]: Práctica clínica privada de la Psic. Fátima Escudero. Atención clínica especializada en Lima, Perú.
+        - generic [ref=e268]:
+          - heading "Contacto" [level=4] [ref=e269]
+          - paragraph [ref=e270]: 📱 +51 924 368 333
+          - paragraph [ref=e271]: 📍 Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad
+        - generic [ref=e272]:
+          - heading "Horario de Atención" [level=4] [ref=e273]
+          - paragraph [ref=e274]: "Lunes a Viernes: 10:00 AM – 8:00 PM"
+          - paragraph [ref=e275]: "Sábados y Domingos: Cerrado"
+      - paragraph [ref=e277]: © 2026 Your Safe Place · Psic. Fátima Escudero · Todos los derechos reservados

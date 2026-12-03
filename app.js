@@ -548,83 +548,63 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+// Helper: convert a Lima slot (e.g. '10:00 AM' on '2026-12-03') to browser local time when Extranjero is active
+function formatSlotForCountry(dateStr, limaSlot) {
+  const paisSelect = document.getElementById('paisConsulta');
+  if (!paisSelect || paisSelect.value !== 'extranjero') {
+    return limaSlot;
+  }
+  const zonaNavegador = Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/Lima';
+  const [time, ampm] = limaSlot.split(' ');
+  let [h, m] = time.split(':').map(Number);
+  if (ampm === 'PM' && h !== 12) h += 12;
+  if (ampm === 'AM' && h === 12) h = 0;
+  const hh = String(h).padStart(2, '0');
+  const mm = String(m).padStart(2, '0');
+  const refDate = dateStr || dateKey(new Date());
+  const fechaLima = new Date(`${refDate}T${hh}:${mm}:00-05:00`);
+  const locale = I18N.currentLang === 'en' ? 'en-US' : 'es-ES';
+  const horaLocal = fechaLima.toLocaleTimeString(locale, {
+    timeZone: zonaNavegador,
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: true
+  });
+  const diaLima = fechaLima.toLocaleDateString('en-CA', { timeZone: 'America/Lima' });
+  const diaDestino = fechaLima.toLocaleDateString('en-CA', { timeZone: zonaNavegador });
+  const nextDayTag = diaDestino > diaLima ? ' (+1 día)' : '';
+  return `${horaLocal}${nextDayTag}`;
+}
+
 // --- Country & Local Timezone Widget ---
 function initCountryAndTimezoneWidget() {
   const paisSelect = document.getElementById('paisConsulta');
-  const grilla = document.getElementById('grillaHorarios');
   const infoZona = document.getElementById('infoZonaActual');
   const limaNotice = document.getElementById('limaTimezoneNotice');
-  if (!paisSelect || !grilla || !infoZona) return;
+  if (!paisSelect) return;
 
-  // Horarios base en Perú (de 10:00 a 20:00 hrs)
-  const horasPeru = [10, 11, 12, 13, 15, 16, 17, 18, 19, 20];
-
-  // Detectar la zona horaria real del navegador del visitante
   const zonaNavegador = Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/Lima';
 
-  function updateLimaNotice() {
-    if (!limaNotice) return;
-    if (paisSelect.value === 'extranjero') {
-      limaNotice.classList.remove('hidden');
-    } else {
-      limaNotice.classList.add('hidden');
-    }
-  }
-
-  function renderizarHorarios() {
-    grilla.innerHTML = '';
+  function updateCountryState() {
     const esExtranjero = paisSelect.value === 'extranjero';
-    const zonaDestino = esExtranjero ? zonaNavegador : 'America/Lima';
-
-    infoZona.textContent = esExtranjero
-      ? `Mostrando horarios en tu hora local (${zonaDestino.replace('_', ' ')})`
-      : 'Mostrando disponibilidad en horario de Perú (Lima · GMT-5)';
-
-    const hoy = new Date().toISOString().split('T')[0];
-
-    horasPeru.forEach(hora => {
-      const horaFormateada = hora.toString().padStart(2, '0');
-      const fechaLima = new Date(`${hoy}T${horaFormateada}:00:00-05:00`);
-
-      const horaLocal = fechaLima.toLocaleTimeString('es-ES', {
-        timeZone: zonaDestino,
-        hour: '2-digit',
-        minute: '2-digit',
-        hour12: true
-      });
-
-      const diaLima = fechaLima.toLocaleDateString('en-CA', { timeZone: 'America/Lima' });
-      const diaDestino = fechaLima.toLocaleDateString('en-CA', { timeZone: zonaDestino });
-      const esDiaSiguiente = diaDestino > diaLima;
-
-      const boton = document.createElement('button');
-      boton.type = 'button';
-      boton.className = 'boton-turno';
-      boton.innerHTML = `
-        ${horaLocal}
-        ${esDiaSiguiente ? '<span class="dia-siguiente">(+1 día)</span>' : ''}
-      `;
-
-      boton.onclick = () => {
-        alert(`Has seleccionado la sesión de las ${horaLocal} (${zonaDestino}).\nEquivalente a las ${horaFormateada}:00 hrs en Perú.`);
-      };
-
-      grilla.appendChild(boton);
-    });
+    if (limaNotice) {
+      limaNotice.classList.toggle('hidden', !esExtranjero);
+    }
+    if (infoZona) {
+      infoZona.textContent = esExtranjero
+        ? `Horarios del calendario ajustados a tu hora local (${zonaNavegador.replace('_', ' ')})`
+        : 'Mostrando horarios en hora oficial de Perú (Lima · GMT-5)';
+    }
+    renderTimeSlots();
+    updateInvestmentCard();
   }
 
-  // Si el visitante entra desde fuera de Perú, seleccionar Extranjero automáticamente
   if (zonaNavegador !== 'America/Lima') {
     paisSelect.value = 'extranjero';
   }
 
-  paisSelect.addEventListener('change', () => {
-    updateLimaNotice();
-    renderizarHorarios();
-  });
-
-  updateLimaNotice();
-  renderizarHorarios();
+  paisSelect.addEventListener('change', updateCountryState);
+  updateCountryState();
 }
 
 // --- Presentation Areas ---
@@ -883,7 +863,7 @@ function renderTimeSlots() {
 
   if (selectedText) {
     if (selectedTime) {
-      selectedText.textContent = `${formatDateLong(activeDate)} · ${selectedTime}`;
+      selectedText.textContent = `${formatDateLong(activeDate)} · ${formatSlotForCountry(activeDate, selectedTime)}`;
     } else {
       selectedText.textContent = `${formatDateLong(activeDate)} · Elige una hora`;
     }
@@ -894,6 +874,7 @@ function renderTimeSlots() {
     const isCollision = packCollisions.includes(slot.time);
     const isClosed = slot.status === 'closed' || isBooked || isCollision;
     const isSelected = selectedTime === slot.time;
+    const displayTime = formatSlotForCountry(activeDate, slot.time);
 
     let badgeText = 'DISPONIBLE';
     let rowClass = 'slot-row';
@@ -914,7 +895,7 @@ function renderTimeSlots() {
 
     return `
       <div class="${rowClass}" data-time="${slot.time}">
-        <span>⏰ ${slot.time}</span>
+        <span>⏰ ${escapeHTML(displayTime)}</span>
         <span class="status-pill">${badgeText}</span>
       </div>
     `;
@@ -1004,7 +985,7 @@ function updateInvestmentCard() {
       const completed = bookingState.packSessions.filter(s => s && s.dateKey && s.time).length;
       badgeDateTime.textContent = completed === 4 ? 'Pack: 4 sesiones programadas' : `Pack: ${completed} de 4 sesiones elegidas`;
     } else if (bookingState.selectedDate && bookingState.selectedTime) {
-      badgeDateTime.textContent = `${formatDateLong(bookingState.selectedDate)} · ${bookingState.selectedTime}`;
+      badgeDateTime.textContent = `${formatDateLong(bookingState.selectedDate)} · ${formatSlotForCountry(bookingState.selectedDate, bookingState.selectedTime)}`;
     } else {
       badgeDateTime.textContent = 'Selecciona fecha y hora';
     }
