@@ -16,9 +16,13 @@ const I18N = {
       hero_title: 'Tu espacio seguro para ',
       hero_highlight: 'sanar',
       pres_subtitle: 'Psic. Fátima Escudero · Especialista en TCC, Terapia de Pareja y Familia',
-      pres_bio: 'Te acompaño en un proceso terapéutico basado en evidencia, con calidez humana y sin juicios. Consultorio privado en el límite de San Isidro, San Borja y La Victoria, Lima, o modalidad virtual por videollamada para todo el Perú y el extranjero.',
+      pres_bio: 'Te acompaño en un proceso terapéutico basado en evidencia, con calidez humana y sin juicios. Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad, o modalidad virtual por videollamada para todo el Perú y el extranjero.',
       pres_services_summary: '💡 <strong>Servicios disponibles:</strong> Sesiones de 60 minutos individuales (S/. 150) y de pareja (S/. 180), además de packs terapéuticos individuales con tarifa reducida.',
-      hero_cta: '📅 Agendar mi Cita',
+      hero_cta: '📅 Agenda tu Sesión',
+      country_question: '🌎 ¿Desde qué país nos consultas?',
+      country_peru: '🇵🇪 Perú',
+      country_foreign: '🌍 Extranjero',
+      lima_tz_notice: 'ℹ️ Los horarios mostrados para agendar corresponden a la hora oficial de Lima, Perú (GMT-5).',
       bio_areas: [
         'Trastorno Límite de la Personalidad (TLP)',
         'Ansiedad · Depresión · Bipolaridad',
@@ -31,7 +35,7 @@ const I18N = {
       s1_header_title: 'Modalidad y Selección de Terapia',
       s1_presencial_title: 'Presencial en Consultorio',
       s1_presencial_badge: 'Lima',
-      s1_presencial_desc: 'Consultorio privado en el Límite San Isidro, San Borja & La Victoria.',
+      s1_presencial_desc: 'Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad',
       s1_virtual_title: 'Virtual por Videollamada',
       s1_virtual_badge: 'Meet / Zoom',
       s1_virtual_desc: 'Sesión online para Lima, provincias de Perú y pacientes en el extranjero.',
@@ -56,7 +60,6 @@ const I18N = {
       fld_email: 'Correo Electrónico',
       hint_email: 'Alfanumérico seguro (@ y .)',
       err_email: 'Ingresa un correo electrónico válido.',
-      fld_reason: 'Motivo de consulta (Breve y confidencial)',
       s4_header_title: 'Información de Abono y Confirmación',
       inv_label: 'INVERSIÓN POR SESIÓN TERAPÉUTICA',
       acc_title: '💳 Cuentas de pago autorizadas para sesión terapéutica:',
@@ -66,9 +69,9 @@ const I18N = {
       vch_empty: 'Sin adjuntar',
       btn_submit_wa: 'Solicitar Cita & Enviar Comprobante por WhatsApp',
       wa_disclaimer: '* Para habilitar el envío, debes adjuntar primero la foto o captura de tu comprobante de abono arriba.<br>Atención estrictamente confidencial bajo secreto profesional.',
-      ft_desc: 'Consultorio psicológico de la Psic. Fátima Escudero. Atención clínica especializada en Lima, Perú.',
+      ft_desc: 'Práctica clínica privada de la Psic. Fátima Escudero. Atención clínica especializada en Lima, Perú.',
       ft_contact: 'Contacto',
-      ft_location: 'Lima, Perú · Límite San Isidro, San Borja & La Victoria',
+      ft_location: 'Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad',
       ft_hours: 'Horario de Atención',
       ft_schedule: 'Lunes a Viernes: 10:00 AM – 8:00 PM',
       ft_weekend: 'Sábados y Domingos: Cerrado',
@@ -87,9 +90,9 @@ const I18N = {
         { id: 'pack4', name: 'Pack 4 Sesiones Individuales', price: 500.00, currency: 'S/.', period: '4 sesiones de 60 min (Ahorro S/. 100)', warm: true }
       ],
       payment_methods: [
-        { name: 'Yape / Plin', badge: 'Móvil', number: '+51 924 368 333', extra: 'Titular: Fátima Escudero' },
-        { name: 'BCP Soles', badge: 'Ahorros', number: '19473121367065', extra: 'CCI: 00219417312136706595' },
-        { name: 'BBVA Soles', badge: 'Independencia', number: '0011-0814-0237429708', extra: 'CCI: 01181400023742970819' }
+        { name: 'Yape', logo: 'assets/logo-yape.jpg', number: '960741317', extra: 'Solo se acepta pago en Yape · Titular: Fátima Escudero', copyable: true },
+        { name: 'BCP Soles', logo: 'assets/logo-bcp.png', number: '19473121367065', extra: 'CCI: 00219417312136706595', copyable: true },
+        { name: 'BBVA Soles', logo: 'assets/logo-bbva.png', number: '0011-0814-0237429708', extra: 'CCI: 01181400023742970819', copyable: true }
       ]
     },
     en: {
@@ -99,9 +102,13 @@ const I18N = {
       hero_title: 'Your safe place to ',
       hero_highlight: 'heal',
       pres_subtitle: 'Psic. Fátima Escudero · Specialist in CBT, Couples & Family Therapy',
-      pres_bio: 'Evidence-based therapeutic support delivered with empathy and zero judgment. In-person clinic at the border of San Isidro, San Borja, and La Victoria, Lima, or online video sessions worldwide.',
+      pres_bio: 'Evidence-based therapeutic support delivered with empathy and zero judgment. Private clinical practice in my private office; the exact location is provided upon booking confirmation to protect confidentiality, or online video sessions worldwide.',
       pres_services_summary: '💡 <strong>Available Services:</strong> 60-minute individual ($60 USD) and couples ($80 USD) psychotherapy sessions.',
-      hero_cta: '📅 Book My Session',
+      hero_cta: '📅 Book Your Session',
+      country_question: '🌎 Which country are you contacting us from?',
+      country_peru: '🇵🇪 Peru',
+      country_foreign: '🌍 Abroad',
+      lima_tz_notice: 'ℹ️ The booking times displayed correspond to official Lima, Peru time (GMT-5).',
       bio_areas: [
         'Borderline Personality Disorder (BPD)',
         'Anxiety · Depression · Bipolarity',
@@ -114,7 +121,7 @@ const I18N = {
       s1_header_title: 'Session Mode & Therapy Selection',
       s1_presencial_title: 'In-person at Clinic',
       s1_presencial_badge: 'Lima',
-      s1_presencial_desc: 'Private clinic at the border of San Isidro, San Borja & La Victoria.',
+      s1_presencial_desc: 'Private clinical practice in my private office; exact location is provided upon booking confirmation to protect confidentiality.',
       s1_virtual_title: 'Online Video Session',
       s1_virtual_badge: 'Meet / Zoom',
       s1_virtual_desc: 'Online video consultation for Lima, Peru provinces, and international patients.',
@@ -440,7 +447,7 @@ function getAvailableSlots(selectedDateKey) {
 
     if (selectedDateKey === todayKey) {
       const slotMinutes = slotToMinutes(slot);
-      if (slotMinutes - currentMinutes < 10) {
+      if (slotMinutes - currentMinutes < 15) {
         return { time: slot, status: 'closed' };
       }
     } else if (selectedDateKey < todayKey) {
@@ -513,6 +520,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Initialize UI components
   renderPresentationAreas();
+  initCountryAndTimezoneWidget();
   initModalitySelector();
   renderTherapyOptions();
   renderCalendar();
@@ -522,7 +530,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initVoucherUploadButton();
   initWhatsAppSubmit();
 
-  // 30-Second Real-Time Check for 10-minute rule
+  // 30-Second Real-Time Check for 15-minute rule
   setInterval(() => {
     if (bookingState.selectedDate || bookingState.service === 'pack4') {
       renderTimeSlots();
@@ -539,6 +547,85 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+
+// --- Country & Local Timezone Widget ---
+function initCountryAndTimezoneWidget() {
+  const paisSelect = document.getElementById('paisConsulta');
+  const grilla = document.getElementById('grillaHorarios');
+  const infoZona = document.getElementById('infoZonaActual');
+  const limaNotice = document.getElementById('limaTimezoneNotice');
+  if (!paisSelect || !grilla || !infoZona) return;
+
+  // Horarios base en Perú (de 10:00 a 20:00 hrs)
+  const horasPeru = [10, 11, 12, 13, 15, 16, 17, 18, 19, 20];
+
+  // Detectar la zona horaria real del navegador del visitante
+  const zonaNavegador = Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/Lima';
+
+  function updateLimaNotice() {
+    if (!limaNotice) return;
+    if (paisSelect.value === 'extranjero') {
+      limaNotice.classList.remove('hidden');
+    } else {
+      limaNotice.classList.add('hidden');
+    }
+  }
+
+  function renderizarHorarios() {
+    grilla.innerHTML = '';
+    const esExtranjero = paisSelect.value === 'extranjero';
+    const zonaDestino = esExtranjero ? zonaNavegador : 'America/Lima';
+
+    infoZona.textContent = esExtranjero
+      ? `Mostrando horarios en tu hora local (${zonaDestino.replace('_', ' ')})`
+      : 'Mostrando disponibilidad en horario de Perú (Lima · GMT-5)';
+
+    const hoy = new Date().toISOString().split('T')[0];
+
+    horasPeru.forEach(hora => {
+      const horaFormateada = hora.toString().padStart(2, '0');
+      const fechaLima = new Date(`${hoy}T${horaFormateada}:00:00-05:00`);
+
+      const horaLocal = fechaLima.toLocaleTimeString('es-ES', {
+        timeZone: zonaDestino,
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: true
+      });
+
+      const diaLima = fechaLima.toLocaleDateString('en-CA', { timeZone: 'America/Lima' });
+      const diaDestino = fechaLima.toLocaleDateString('en-CA', { timeZone: zonaDestino });
+      const esDiaSiguiente = diaDestino > diaLima;
+
+      const boton = document.createElement('button');
+      boton.type = 'button';
+      boton.className = 'boton-turno';
+      boton.innerHTML = `
+        ${horaLocal}
+        ${esDiaSiguiente ? '<span class="dia-siguiente">(+1 día)</span>' : ''}
+      `;
+
+      boton.onclick = () => {
+        alert(`Has seleccionado la sesión de las ${horaLocal} (${zonaDestino}).\nEquivalente a las ${horaFormateada}:00 hrs en Perú.`);
+      };
+
+      grilla.appendChild(boton);
+    });
+  }
+
+  // Si el visitante entra desde fuera de Perú, seleccionar Extranjero automáticamente
+  if (zonaNavegador !== 'America/Lima') {
+    paisSelect.value = 'extranjero';
+  }
+
+  paisSelect.addEventListener('change', () => {
+    updateLimaNotice();
+    renderizarHorarios();
+  });
+
+  updateLimaNotice();
+  renderizarHorarios();
+}
 
 // --- Presentation Areas ---
 function renderPresentationAreas() {
@@ -930,16 +1017,50 @@ function renderPaymentAccounts() {
   if (!grid) return;
   const methods = I18N.t('payment_methods');
 
-  grid.innerHTML = methods.map(m => `
+  grid.innerHTML = methods.map((m, idx) => `
     <div class="account-card">
       <div class="acc-header">
         <span class="acc-name">${escapeHTML(m.name)}</span>
-        <span class="acc-badge">${escapeHTML(m.badge)}</span>
+        ${m.logo
+          ? `<img src="${escapeHTML(m.logo)}" alt="${escapeHTML(m.name)}" class="acc-logo">`
+          : `<span class="acc-badge">${escapeHTML(m.badge || '')}</span>`
+        }
       </div>
-      <div class="acc-number">${escapeHTML(m.number)}</div>
+      <div class="acc-number-row">
+        <span class="acc-number">${escapeHTML(m.number)}</span>
+        ${m.copyable
+          ? `<button type="button" class="btn-copy-acc" data-copy="${escapeHTML(m.number)}" id="copyBtn-${idx}">📋 Copiar</button>`
+          : ''
+        }
+      </div>
       <div class="acc-cci">${escapeHTML(m.extra)}</div>
     </div>
   `).join('');
+
+  grid.querySelectorAll('.btn-copy-acc').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const text = btn.getAttribute('data-copy');
+      if (!text) return;
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.innerHTML;
+        btn.innerHTML = '✓ Copiado';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.innerHTML = orig;
+          btn.classList.remove('copied');
+        }, 1800);
+      }).catch(() => {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        btn.innerHTML = '✓ Copiado';
+        setTimeout(() => { btn.innerHTML = '📋 Copiar'; }, 1800);
+      });
+    });
+  });
 }
 
 // --- Patient Form Validation ---
@@ -1097,7 +1218,6 @@ function initWhatsAppSubmit() {
     const dni = document.getElementById('pDNI').value.trim();
     const wa = document.getElementById('pWhatsApp').value.trim();
     const email = document.getElementById('pEmail').value.trim();
-    const reason = document.getElementById('pReason').value.trim() || '—';
     const modalityLabel = bookingState.modality === 'presencial' ? 'Presencial (Lima)' : 'Virtual (Meet / Zoom)';
 
     const appt = {
@@ -1110,7 +1230,6 @@ function initWhatsAppSubmit() {
       serviceName: srv.name,
       modality: bookingState.modality,
       modalityLabel,
-      reason: escapeHTML(reason),
       amount: srv.price,
       currency: srv.currency,
       lang: I18N.currentLang,
@@ -1133,14 +1252,11 @@ function initWhatsAppSubmit() {
       appt.dateKey = bookingState.selectedDate;
       appt.time = bookingState.selectedTime;
       appt.dateLabel = formatDateLong(bookingState.selectedDate, 'es');
-      scheduleWhatsAppText = `   ${appt.dateLabel} · ${appt.time}`;
+      scheduleWhatsAppText = `${appt.dateLabel} · ${appt.time}`;
     }
 
     // Save to persistent storage
     Store.add(appt);
-
-    const methods = I18N.t('payment_methods');
-    const payAccounts = methods.map(m => m.name).join(' / ');
 
     const whatsappMessage = 
 `🌿 *SOLICITUD DE CITA · YOUR SAFE PLACE*
@@ -1151,12 +1267,7 @@ function initWhatsAppSubmit() {
 📧 *Correo:* ${email}
 🧠 *Servicio:* ${srv.name}
 📍 *Modalidad:* ${modalityLabel}
-🗓️ *Fecha y Hora / Cronograma:*
-${scheduleWhatsAppText}
-💭 *Motivo:* ${reason}
-─────────────────────
-💰 *INVERSIÓN:* ${srv.currency} ${srv.price.toFixed(2)}
-💳 *Cuenta de pago de sesión terapéutica:* ${payAccounts}
+🗓️ *Fecha y Hora / Cronograma:* ${scheduleWhatsAppText}
 📎 *COMPROBANTE:* ${appt.voucherName || 'voucher.jpg'}. Adjunto la captura en este chat.`;
 
     const waURL = 'https://wa.me/51924368333?text=' + encodeURIComponent(whatsappMessage);
@@ -1171,7 +1282,18 @@ ${scheduleWhatsAppText}
     if (modal) modal.classList.add('show');
 
     if (modalWaBtn) {
-      modalWaBtn.onclick = () => {
+      modalWaBtn.onclick = async () => {
+        if (navigator.canShare && bookingState.voucherFile && navigator.canShare({ files: [bookingState.voucherFile] })) {
+          try {
+            await navigator.share({
+              files: [bookingState.voucherFile],
+              text: whatsappMessage
+            });
+            return;
+          } catch (err) {
+            if (err && err.name === 'AbortError') return;
+          }
+        }
         window.open(waURL, '_blank');
       };
     }

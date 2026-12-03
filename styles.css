@@ -228,8 +228,29 @@ ul{list-style:none}
 .account-card .acc-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
 .account-card .acc-name{font-size:13px;font-weight:700;color:var(--ink)}
 .account-card .acc-badge{font-size:10px;font-weight:600;padding:2px 6px;border-radius:8px;background:var(--bg-alt);color:var(--accent-dark)}
-.account-card .acc-number{font-size:14px;font-weight:700;color:var(--accent-deep);margin-bottom:2px}
+.account-card .acc-logo{width:28px;height:28px;object-fit:contain;border-radius:6px}
+.account-card .acc-number-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.account-card .acc-number{font-size:14px;font-weight:700;color:var(--accent-deep);word-break:break-all}
+.btn-copy-acc{padding:4px 9px;font-size:11px;font-weight:600;border:1px solid var(--border);background:var(--bg);color:var(--accent-deep);border-radius:6px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}
+.btn-copy-acc:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn-copy-acc.copied{background:var(--success-bg);color:var(--success);border-color:var(--success)}
 .account-card .acc-cci{font-size:11px;color:var(--muted);line-height:1.4}
+
+/* COUNTRY & TIMEZONE WIDGET */
+.presentation-subtitle.top-subtitle{font-size:15px;font-weight:600;color:var(--accent-dark);margin-bottom:10px;letter-spacing:.2px}
+.country-timezone-section{padding:28px 0 8px;background:var(--surface)}
+.country-timezone-box{max-width:540px;margin:0 auto;display:flex;flex-direction:column;gap:14px;align-items:center}
+.country-question-box{width:100%;max-width:500px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px 20px;text-align:center}
+.selector-horario-container{font-family:system-ui,-apple-system,sans-serif;width:100%;max-width:500px;padding:20px;border:1px solid #e2e8f0;border-radius:12px;background-color:#ffffff}
+.etiqueta-zona{display:block;font-weight:600;margin-bottom:8px;color:#1e293b}
+.desplegable-zona{width:100%;padding:10px 12px;font-size:15px;border:1px solid #cbd5e1;border-radius:8px;background-color:#f8fafc;color:#0f172a;cursor:pointer}
+.texto-ayuda{font-size:13px;color:#64748b;margin:10px 0 16px 0}
+.grilla-turnos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.boton-turno{padding:10px 8px;border:1px solid #0d9488;background-color:#f0fdfa;color:#0f766e;border-radius:8px;font-weight:500;font-size:14px;cursor:pointer;text-align:center;transition:all 0.2s}
+.boton-turno:hover{background-color:#0d9488;color:#ffffff}
+.dia-siguiente{display:block;font-size:11px;color:#d97706;font-weight:600}
+.boton-turno:hover .dia-siguiente{color:#fef3c7}
+.lima-timezone-notice{background:#FEF9C3;border:1px solid #FDE68A;color:#92400E;font-size:12px;font-weight:600;padding:8px 12px;border-radius:8px;margin-bottom:10px}
 
 .voucher-upload-card{border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:20px;background:#fff;margin-bottom:24px}
 .voucher-upload-card h4{font-size:14px;font-family:var(--font-body);font-weight:600;color:var(--ink);margin-bottom:4px}
