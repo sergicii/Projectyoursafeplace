@@ -1263,18 +1263,7 @@ function initWhatsAppSubmit() {
     if (modal) modal.classList.add('show');
 
     if (modalWaBtn) {
-      modalWaBtn.onclick = async () => {
-        if (navigator.canShare && bookingState.voucherFile && navigator.canShare({ files: [bookingState.voucherFile] })) {
-          try {
-            await navigator.share({
-              files: [bookingState.voucherFile],
-              text: whatsappMessage
-            });
-            return;
-          } catch (err) {
-            if (err && err.name === 'AbortError') return;
-          }
-        }
+      modalWaBtn.onclick = () => {
         window.open(waURL, '_blank');
       };
     }
