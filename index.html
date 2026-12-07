@@ -1,340 +1,647 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Your Safe Place — Consultorio psicológico de la Psic. Fátima Escudero en Lima, Perú. Terapia individual, pareja y paquetes clínicos presenciales y virtuales."
+    />
+    <meta name="robots" content="index, follow" />
+    <title>
+      Your Safe Place · Psic. Fátima Escudero — Agendamiento Clínico
+    </title>
+    <link rel="icon" href="assets/logo-fatima.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Your Safe Place — Consultorio psicológico de la Psic. Fátima Escudero en Lima, Perú. Terapia individual, pareja y paquetes clínicos presenciales y virtuales.">
-  <meta name="robots" content="index, follow">
-  <title>Your Safe Place · Psic. Fátima Escudero — Agendamiento Clínico</title>
-  <link rel="icon" href="assets/logo-fatima.jpg" type="image/jpeg">
-  <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-
-  <!-- NAV -->
-  <nav class="nav" id="mainNav">
-    <div class="nav-inner">
-      <a href="#" class="nav-brand">
-        <img src="assets/logo-fatima.jpg" alt="YourSafePlace.pe">
-        <span>YourSafePlace.pe</span>
-      </a>
-      <div class="nav-links" id="navLinks">
-        <a href="#presentacion" data-i18n="nav_about">Sobre Mí</a>
-        <a href="#agendamiento" data-i18n="nav_booking">Agendar Cita</a>
-        <a href="https://wa.me/51924368333" target="_blank" rel="noopener" class="nav-wa">💬 WhatsApp</a>
+  <body>
+    <!-- NAV -->
+    <nav class="nav" id="mainNav">
+      <div class="nav-inner">
+        <a href="#" class="nav-brand">
+          <img src="assets/logo-fatima.jpg" alt="YourSafePlace.pe" />
+          <span>@YourSafePlace.pe</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="#presentacion" data-i18n="nav_about">Sobre Mí</a>
+          <a href="#agendamiento" data-i18n="nav_booking">Agendar Cita</a>
+          <div class="nav-social-group" aria-label="Redes sociales y contacto">
+            <a
+              href="https://wa.me/51924368333"
+              target="_blank"
+              rel="noopener"
+              class="social-icon-btn wa"
+              aria-label="WhatsApp"
+              title="WhatsApp"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2C6.5 2 2 6.5 2 12.03c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.33a9.98 9.98 0 0 0 4.94 1.3h.01c5.52 0 10.02-4.5 10.02-10.03C22.06 6.5 17.56 2 12.03 2zm5.84 14.22c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/yoursafeplace.pe/"
+              target="_blank"
+              rel="noopener"
+              class="social-icon-btn ig"
+              aria-label="Instagram"
+              title="Instagram"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5zm9.2 1.45a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/>
+              </svg>
+            </a>
+            <a
+              href="https://www.tiktok.com/@yoursafeplace.pe"
+              target="_blank"
+              rel="noopener"
+              class="social-icon-btn tt"
+              aria-label="TikTok"
+              title="TikTok"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.4a6.33 6.33 0 0 0-.86-.06A6.34 6.34 0 0 0 3 15.68a6.34 6.34 0 0 0 10.86 4.43c1.21-1.22 1.89-2.87 1.89-4.59V8.81a8.25 8.25 0 0 0 4.84 1.56V6.93c-.34 0-.67-.08-1-.24z"/>
+              </svg>
+            </a>
+            <a
+              href="https://www.facebook.com/profile.php?id=61594015094310"
+              target="_blank"
+              rel="noopener"
+              class="social-icon-btn fb"
+              aria-label="Facebook"
+              title="Facebook"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.56c0-.93.26-1.56 1.59-1.56h1.7V4.14c-.3-.04-1.3-.14-2.48-.14-2.45 0-4.13 1.5-4.13 4.24v2.36H7.4v3.2h2.78V22h3.32z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="nav-actions">
+          <div class="lang-toggle">
+            <button class="active" data-lang="es">ES</button>
+            <button data-lang="en">EN</button>
+          </div>
+          <button class="nav-hamburger" id="navHamburger" aria-label="Menú">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
       </div>
-      <div class="nav-actions">
-        <div class="lang-toggle">
-          <button class="active" data-lang="es">ES</button>
-          <button data-lang="en">EN</button>
+    </nav>
+
+    <!-- 1. PRESENTACIÓN CLÍNICA UNIFICADA -->
+    <section class="presentation" id="presentacion">
+      <div class="wrap">
+        <div class="presentation-grid">
+          <div class="presentation-text" id="presText">
+            <p
+              class="presentation-subtitle top-subtitle"
+              data-i18n="pres_subtitle"
+            >
+              Psic. Fátima Escudero · Especialista en TCC, Terapia de Pareja y
+              Familia
+            </p>
+            <h1>
+              <span data-i18n="hero_title">Tu espacio seguro para </span
+              ><span class="highlight" data-i18n="hero_highlight">sanar</span>
+            </h1>
+            <p class="presentation-bio" data-i18n="pres_bio">
+              Te acompaño en un proceso terapéutico basado en evidencia, con
+              calidez humana y sin juicios. Práctica clínica privada en mi
+              consultorio privado; la ubicación exacta se facilita al formalizar
+              la reserva para resguardar la confidencialidad, o modalidad
+              virtual por videollamada para todo el Perú y el extranjero.
+            </p>
+
+            <div class="presentation-areas" id="presAreas">
+              <!-- Badges populated by JS -->
+            </div>
+
+            <div
+              class="presentation-services-summary"
+              data-i18n="pres_services_summary"
+            >
+              💡 <strong>Servicios disponibles:</strong> Sesiones de 60 minutos
+              individuales (S/. 150) y de pareja (S/. 180), además de packs
+              terapéuticos individuales con tarifa reducida.
+            </div>
+
+            <a
+              href="#agendamiento"
+              class="btn btn-primary btn-lg"
+              data-i18n="hero_cta"
+              >📅 Agenda tu Sesión</a
+            >
+          </div>
+
+          <div class="presentation-photo">
+            <div class="photo-accent"></div>
+            <img
+              src="assets/foto-fatima-1.jpg"
+              alt="Psicóloga Fátima Escudero"
+              id="presImg"
+            />
+          </div>
         </div>
-        <button class="nav-hamburger" id="navHamburger"
-          aria-label="Menú"><span></span><span></span><span></span></button>
       </div>
-    </div>
-  </nav>
+    </section>
 
-  <!-- 1. PRESENTACIÓN CLÍNICA UNIFICADA -->
-  <section class="presentation" id="presentacion">
-    <div class="wrap">
-      <div class="presentation-grid">
-        <div class="presentation-text" id="presText">
-          <p class="presentation-subtitle top-subtitle" data-i18n="pres_subtitle">Psic. Fátima Escudero · Especialista en TCC,
-            Terapia de Pareja y Familia</p>
-          <h1><span data-i18n="hero_title">Tu espacio seguro para </span><span class="highlight"
-              data-i18n="hero_highlight">sanar</span></h1>
-          <p class="presentation-bio" data-i18n="pres_bio">Te acompaño en un proceso terapéutico basado en evidencia,
-            con calidez humana y sin juicios. Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad, o modalidad virtual por videollamada para todo el Perú y el extranjero.</p>
-
-          <div class="presentation-areas" id="presAreas">
-            <!-- Badges populated by JS -->
+    <!-- SELECTOR DE PAÍS (CENTRADO) -->
+    <section class="country-timezone-section" id="paisZonaSection">
+      <div class="wrap">
+        <div class="country-timezone-box">
+          <div class="selector-horario-container">
+            <label
+              for="paisConsulta"
+              class="etiqueta-zona"
+              data-i18n="country_question"
+            >
+              🌎 ¿Desde qué país nos consultas?
+            </label>
+            <select id="paisConsulta" class="desplegable-zona">
+              <option value="peru" data-i18n="country_peru">🇵🇪 Perú</option>
+              <option value="extranjero" data-i18n="country_foreign">
+                🌍 Extranjero
+              </option>
+            </select>
+            <p
+              id="infoZonaActual"
+              class="texto-ayuda"
+              style="margin-bottom: 0"
+            ></p>
           </div>
-
-          <div class="presentation-services-summary" data-i18n="pres_services_summary">
-            💡 <strong>Servicios disponibles:</strong> Sesiones de 60 minutos individuales (S/. 150) y de pareja (S/.
-            180), además de packs terapéuticos individuales con tarifa reducida.
-          </div>
-
-          <a href="#agendamiento" class="btn btn-primary btn-lg" data-i18n="hero_cta">📅 Agenda tu Sesión</a>
-        </div>
-
-        <div class="presentation-photo">
-          <div class="photo-accent"></div>
-          <img src="assets/foto-fatima-1.jpg" alt="Psicóloga Fátima Escudero" id="presImg">
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SELECTOR DE PAÍS (CENTRADO) -->
-  <section class="country-timezone-section" id="paisZonaSection">
-    <div class="wrap">
-      <div class="country-timezone-box">
-        <div class="selector-horario-container">
-          <label for="paisConsulta" class="etiqueta-zona" data-i18n="country_question">
-            🌎 ¿Desde qué país nos consultas?
-          </label>
-          <select id="paisConsulta" class="desplegable-zona">
-            <option value="peru" data-i18n="country_peru">🇵🇪 Perú</option>
-            <option value="extranjero" data-i18n="country_foreign">🌍 Extranjero</option>
-          </select>
-          <p id="infoZonaActual" class="texto-ayuda" style="margin-bottom:0;"></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 2. AGENDAMIENTO UNIFICADO EN UNA SOLA VISTA -->
-  <section class="booking-section" id="agendamiento">
-    <div class="wrap">
-      <div class="booking-main-card">
-
-        <!-- ================= PASO 1 ================= -->
-        <div class="step-header">
-          <span class="step-badge">1</span>
-          <h2 class="step-title" data-i18n="s1_header_title">Modalidad y Selección de Terapia</h2>
-        </div>
-
-        <!-- Modalidad Radio Cards -->
-        <div class="modality-grid">
-          <div class="card-option selected" id="modPresencial" data-modality="presencial">
-            <div class="radio-top">
-              <span class="radio-label">
-                <span class="radio-circle"></span>
-                🏢 <span data-i18n="s1_presencial_title">Presencial en Consultorio</span>
-              </span>
-              <span class="pill-badge" data-i18n="s1_presencial_badge">Lima</span>
-            </div>
-            <p class="card-desc" data-i18n="s1_presencial_desc">Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad</p>
+    <!-- 2. AGENDAMIENTO UNIFICADO EN UNA SOLA VISTA -->
+    <section class="booking-section" id="agendamiento">
+      <div class="wrap">
+        <div class="booking-main-card">
+          <!-- ================= PASO 1 ================= -->
+          <div class="step-header">
+            <span class="step-badge">1</span>
+            <h2 class="step-title" data-i18n="s1_header_title">
+              Modalidad y Selección de Terapia
+            </h2>
           </div>
 
-          <div class="card-option" id="modVirtual" data-modality="virtual">
-            <div class="radio-top">
-              <span class="radio-label">
-                <span class="radio-circle"></span>
-                💻 <span data-i18n="s1_virtual_title">Virtual por Videollamada</span>
-              </span>
-              <span class="pill-badge warm" data-i18n="s1_virtual_badge">Meet / Zoom</span>
+          <!-- Modalidad Radio Cards -->
+          <div class="modality-grid">
+            <div
+              class="card-option selected"
+              id="modPresencial"
+              data-modality="presencial"
+            >
+              <div class="radio-top">
+                <span class="radio-label">
+                  <span class="radio-circle"></span>
+                  🏢
+                  <span data-i18n="s1_presencial_title"
+                    >Presencial en Consultorio</span
+                  >
+                </span>
+                <span class="pill-badge" data-i18n="s1_presencial_badge"
+                  >Lima</span
+                >
+              </div>
+              <p class="card-desc" data-i18n="s1_presencial_desc">
+                Práctica clínica privada en mi consultorio privado; la ubicación
+                exacta se facilita al formalizar la reserva para resguardar la
+                confidencialidad
+              </p>
             </div>
-            <p class="card-desc" data-i18n="s1_virtual_desc">Sesión online para Lima, provincias de Perú y pacientes en
-              el extranjero.</p>
-          </div>
-        </div>
 
-        <!-- Terapias Radio Cards -->
-        <div class="therapy-subheading" data-i18n="s1_therapy_subheading">Selecciona la Terapia o Paquete:</div>
-        <div class="therapy-grid" id="therapyGrid">
-          <!-- Populated dynamically (2 or 3 cards based on ES/EN) -->
-        </div>
-
-        <div class="step-divider"></div>
-
-        <!-- ================= PASO 2 ================= -->
-        <div class="step-header">
-          <span class="step-badge">2</span>
-          <h2 class="step-title" data-i18n="s2_header_title">Fecha y Horario de la Sesión</h2>
-          <div class="legend-row">
-            <span class="legend-item"><span class="legend-dot disponible"></span> <span
-                data-i18n="leg_disp">Disponible</span></span>
-            <span class="legend-item"><span class="legend-dot ocupado"></span> <span
-                data-i18n="leg_ocup">Ocupado</span></span>
-            <span class="legend-item"><span class="legend-dot cerrado"></span> <span
-                data-i18n="leg_cerr">Cerrado</span></span>
-          </div>
-        </div>
-
-        <!-- Pack 4 Tabs (Visible only if Pack 4 is selected) -->
-        <div class="pack-tabs-container hidden" id="packTabsContainer">
-          <div class="pack-tabs" id="packTabs"></div>
-        </div>
-
-        <div class="calendar-row">
-          <!-- Calendar -->
-          <div class="cal-box">
-            <div class="cal-header">
-              <button id="calPrev" type="button" aria-label="Mes anterior">‹</button>
-              <h3 id="calMonthYear">Noviembre 2026</h3>
-              <button id="calNext" type="button" aria-label="Mes siguiente">›</button>
+            <div class="card-option" id="modVirtual" data-modality="virtual">
+              <div class="radio-top">
+                <span class="radio-label">
+                  <span class="radio-circle"></span>
+                  💻
+                  <span data-i18n="s1_virtual_title"
+                    >Virtual por Videollamada</span
+                  >
+                </span>
+                <span class="pill-badge warm" data-i18n="s1_virtual_badge"
+                  >Meet / Zoom</span
+                >
+              </div>
+              <p class="card-desc" data-i18n="s1_virtual_desc">
+                Sesión online para Lima, provincias de Perú y pacientes en el
+                extranjero.
+              </p>
             </div>
-            <div class="cal-grid" id="calGrid"></div>
-            <p class="cal-note" data-i18n="cal_note">* Atención de Lunes a Viernes. Fines de semana y fechas pasadas no
-              están disponibles.</p>
           </div>
 
-          <!-- Time Slots -->
-          <div class="slots-box">
-            <div class="slots-header">
-              <span class="slots-label" data-i18n="slots_lbl">HORARIOS DISPONIBLES (60 MIN)</span>
-              <span class="slots-free-badge" id="slotsFreeBadge">10 libres</span>
+          <!-- Terapias Radio Cards -->
+          <div class="therapy-subheading" data-i18n="s1_therapy_subheading">
+            Selecciona la Terapia o Paquete:
+          </div>
+          <div class="therapy-grid" id="therapyGrid">
+            <!-- Populated dynamically (2 or 3 cards based on ES/EN) -->
+          </div>
+
+          <div class="step-divider"></div>
+
+          <!-- ================= PASO 2 ================= -->
+          <div class="step-header">
+            <span class="step-badge">2</span>
+            <h2 class="step-title" data-i18n="s2_header_title">
+              Fecha y Horario de la Sesión
+            </h2>
+            <div class="legend-row">
+              <span class="legend-item"
+                ><span class="legend-dot disponible"></span>
+                <span data-i18n="leg_disp">Disponible</span></span
+              >
+              <span class="legend-item"
+                ><span class="legend-dot ocupado"></span>
+                <span data-i18n="leg_ocup">Ocupado</span></span
+              >
+              <span class="legend-item"
+                ><span class="legend-dot cerrado"></span>
+                <span data-i18n="leg_cerr">Cerrado</span></span
+              >
             </div>
-            <div class="lima-timezone-notice hidden" id="limaTimezoneNotice" data-i18n="lima_tz_notice">
-              ℹ️ Los horarios mostrados para agendar corresponden a la hora oficial de Lima, Perú (GMT-5).
+          </div>
+
+          <!-- Pack 4 Tabs (Visible only if Pack 4 is selected) -->
+          <div class="pack-tabs-container hidden" id="packTabsContainer">
+            <div class="pack-tabs" id="packTabs"></div>
+          </div>
+
+          <div class="calendar-row">
+            <!-- Calendar -->
+            <div class="cal-box">
+              <div class="cal-header">
+                <button id="calPrev" type="button" aria-label="Mes anterior">
+                  ‹
+                </button>
+                <h3 id="calMonthYear">Noviembre 2026</h3>
+                <button id="calNext" type="button" aria-label="Mes siguiente">
+                  ›
+                </button>
+              </div>
+              <div class="cal-grid" id="calGrid"></div>
+              <p class="cal-note" data-i18n="cal_note">
+                * Atención de Lunes a Viernes. Fines de semana y fechas pasadas
+                no están disponibles.
+              </p>
             </div>
-            <div class="slots-date-title" id="slotsDateTitle">Selecciona una fecha en el calendario</div>
-            <div class="slots-scroll" id="slotsList">
-              <div style="text-align:center;color:var(--muted);padding:30px 10px;font-size:13px;"
-                data-i18n="slots_placeholder">
-                Haz clic en un día del calendario a la izquierda para ver los horarios disponibles.
+
+            <!-- Time Slots -->
+            <div class="slots-box">
+              <div class="slots-header">
+                <span class="slots-label" data-i18n="slots_lbl"
+                  >HORARIOS DISPONIBLES (60 MIN)</span
+                >
+                <span class="slots-free-badge" id="slotsFreeBadge"
+                  >10 libres</span
+                >
+              </div>
+              <div
+                class="lima-timezone-notice hidden"
+                id="limaTimezoneNotice"
+                data-i18n="lima_tz_notice"
+              >
+                ℹ️ Los horarios mostrados para agendar corresponden a la hora
+                oficial de Lima, Perú (GMT-5).
+              </div>
+              <div class="slots-date-title" id="slotsDateTitle">
+                Selecciona una fecha en el calendario
+              </div>
+              <div class="slots-scroll" id="slotsList">
+                <div
+                  style="
+                    text-align: center;
+                    color: var(--muted);
+                    padding: 30px 10px;
+                    font-size: 13px;
+                  "
+                  data-i18n="slots_placeholder"
+                >
+                  Haz clic en un día del calendario a la izquierda para ver los
+                  horarios disponibles.
+                </div>
+              </div>
+              <div class="slots-selected-summary" id="slotsSelectedSummary">
+                Horario seleccionado: <strong id="selectedSlotText">—</strong>
               </div>
             </div>
-            <div class="slots-selected-summary" id="slotsSelectedSummary">
-              Horario seleccionado: <strong id="selectedSlotText">—</strong>
+          </div>
+
+          <div class="step-divider"></div>
+
+          <!-- ================= PASO 3 ================= -->
+          <div class="step-header">
+            <span class="step-badge">3</span>
+            <h2 class="step-title" data-i18n="s3_header_title">
+              Datos de Contacto del Paciente
+            </h2>
+          </div>
+
+          <form id="bookingForm" novalidate onsubmit="return false;">
+            <div class="patient-form-grid">
+              <div class="form-field">
+                <label for="pName"
+                  ><span data-i18n="fld_name">Nombres y Apellidos</span>
+                  <span class="req">*</span></label
+                >
+                <input
+                  type="text"
+                  id="pName"
+                  placeholder="Ej: Mariana Ramos Salazar"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-hint" data-i18n="hint_name"
+                  >Solo letras y espacios (sin números ni caracteres
+                  especiales)</span
+                >
+                <span class="field-err" data-i18n="err_name"
+                  >Ingresa un nombre válido (mínimo 3 letras).</span
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="pDNI"
+                  ><span data-i18n="fld_dni">DNI / Documento de Identidad</span>
+                  <span class="req">*</span></label
+                >
+                <input
+                  type="text"
+                  id="pDNI"
+                  placeholder="Ej: 72849102"
+                  maxlength="10"
+                  inputmode="numeric"
+                  required
+                />
+                <span class="field-hint" data-i18n="hint_dni"
+                  >Solo números (máximo 10 dígitos)</span
+                >
+                <span class="field-err" data-i18n="err_dni"
+                  >Ingresa entre 8 y 10 dígitos numéricos.</span
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="pWhatsApp"
+                  ><span data-i18n="fld_wa">WhatsApp de Contacto</span>
+                  <span class="req">*</span></label
+                >
+                <input
+                  type="tel"
+                  id="pWhatsApp"
+                  placeholder="Ej: 924123456"
+                  maxlength="12"
+                  inputmode="tel"
+                  required
+                />
+                <span class="field-hint" data-i18n="hint_wa">Solo números</span>
+                <span class="field-err" data-i18n="err_wa"
+                  >Ingresa un número de WhatsApp válido (9 a 12 dígitos).</span
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="pEmail"
+                  ><span data-i18n="fld_email">Correo Electrónico</span>
+                  <span class="req">*</span></label
+                >
+                <input
+                  type="email"
+                  id="pEmail"
+                  placeholder="Ej: mariana@correo.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-hint" data-i18n="hint_email"
+                  >Alfanumérico seguro (@ y .)</span
+                >
+                <span class="field-err" data-i18n="err_email"
+                  >Ingresa un correo electrónico válido.</span
+                >
+              </div>
+            </div>
+          </form>
+
+          <div class="step-divider"></div>
+
+          <!-- ================= PASO 4 ================= -->
+          <div class="step-header">
+            <span class="step-badge">4</span>
+            <h2 class="step-title" data-i18n="s4_header_title">
+              Información de Abono y Confirmación
+            </h2>
+          </div>
+
+          <!-- Tarjeta de Inversión Seleccionada -->
+          <div class="investment-card">
+            <div>
+              <div class="inv-label" data-i18n="inv_label">
+                INVERSIÓN POR SESIÓN TERAPÉUTICA
+              </div>
+              <div class="inv-amount" id="invAmount">S/. 150.00</div>
+              <div class="inv-sub" id="invSub">
+                Terapia Individual (60 min · Psic. Fátima Escudero)
+              </div>
+            </div>
+            <div class="dynamic-badge" id="dynamicBadge">
+              🏢 <span id="badgeModality">Presencial (Lima)</span><br />
+              <small id="badgeDateTime">Selecciona fecha y hora</small>
             </div>
           </div>
-        </div>
 
-        <div class="step-divider"></div>
+          <!-- Cuentas Bancarias Autorizadas -->
+          <div class="accounts-subheading" data-i18n="acc_title">
+            💳 Cuentas de pago autorizadas para sesión terapéutica:
+          </div>
+          <div class="accounts-grid" id="accountsGrid">
+            <!-- Populated by JS -->
+          </div>
 
-        <!-- ================= PASO 3 ================= -->
-        <div class="step-header">
-          <span class="step-badge">3</span>
-          <h2 class="step-title" data-i18n="s3_header_title">Datos de Contacto del Paciente</h2>
-        </div>
+          <!-- Voucher Upload Box -->
+          <div class="voucher-upload-card">
+            <h4 data-i18n="vch_title">
+              📎 Adjuntar Fotografía o Captura del Pago *
+            </h4>
+            <p data-i18n="vch_desc">
+              Sube el comprobante de abono para que Fátima lo verifique y valide
+              tu cita.
+            </p>
 
-        <form id="bookingForm" novalidate onsubmit="return false;">
-          <div class="patient-form-grid">
-            <div class="form-field">
-              <label for="pName"><span data-i18n="fld_name">Nombres y Apellidos</span> <span
-                  class="req">*</span></label>
-              <input type="text" id="pName" placeholder="Ej: Mariana Ramos Salazar" autocomplete="name" required>
-              <span class="field-hint" data-i18n="hint_name">Solo letras y espacios (sin números ni caracteres
-                especiales)</span>
-              <span class="field-err" data-i18n="err_name">Ingresa un nombre válido (mínimo 3 letras).</span>
-            </div>
-
-            <div class="form-field">
-              <label for="pDNI"><span data-i18n="fld_dni">DNI / Documento de Identidad</span> <span
-                  class="req">*</span></label>
-              <input type="text" id="pDNI" placeholder="Ej: 72849102" maxlength="10" inputmode="numeric" required>
-              <span class="field-hint" data-i18n="hint_dni">Solo números (máximo 10 dígitos)</span>
-              <span class="field-err" data-i18n="err_dni">Ingresa entre 8 y 10 dígitos numéricos.</span>
-            </div>
-
-            <div class="form-field">
-              <label for="pWhatsApp"><span data-i18n="fld_wa">WhatsApp de Contacto</span> <span
-                  class="req">*</span></label>
-              <input type="tel" id="pWhatsApp" placeholder="Ej: 924123456" maxlength="12" inputmode="tel" required>
-              <span class="field-hint" data-i18n="hint_wa">Solo números</span>
-              <span class="field-err" data-i18n="err_wa">Ingresa un número de WhatsApp válido (9 a 12 dígitos).</span>
-            </div>
-
-            <div class="form-field">
-              <label for="pEmail"><span data-i18n="fld_email">Correo Electrónico</span> <span
-                  class="req">*</span></label>
-              <input type="email" id="pEmail" placeholder="Ej: mariana@correo.com" autocomplete="email" required>
-              <span class="field-hint" data-i18n="hint_email">Alfanumérico seguro (@ y .)</span>
-              <span class="field-err" data-i18n="err_email">Ingresa un correo electrónico válido.</span>
+            <div class="voucher-btn-row">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="btnSelectVoucher"
+              >
+                📁
+                <span data-i18n="btn_upload">Seleccionar archivo de pago</span>
+              </button>
+              <input
+                type="file"
+                id="pVoucher"
+                accept=".jpg,.jpeg,.png,.webp"
+                style="display: none"
+              />
+              <span
+                class="voucher-status-pill"
+                id="voucherStatusText"
+                data-i18n="vch_empty"
+                >Sin adjuntar</span
+              >
             </div>
           </div>
-        </form>
 
-        <div class="step-divider"></div>
-
-        <!-- ================= PASO 4 ================= -->
-        <div class="step-header">
-          <span class="step-badge">4</span>
-          <h2 class="step-title" data-i18n="s4_header_title">Información de Abono y Confirmación</h2>
+          <!-- Big CTA WhatsApp Button -->
+          <button
+            type="button"
+            class="wa-submit-btn"
+            id="btnSubmitWhatsApp"
+            disabled
+          >
+            📱
+            <span data-i18n="btn_submit_wa"
+              >Solicitar Cita &amp; Enviar Comprobante por WhatsApp</span
+            >
+          </button>
+          <p class="wa-disclaimer" id="waDisclaimer" data-i18n="wa_disclaimer">
+            * Para habilitar el envío, debes adjuntar primero la foto o captura
+            de tu comprobante de abono arriba.<br />
+            Atención estrictamente confidencial bajo secreto profesional.
+          </p>
         </div>
+      </div>
+    </section>
 
-        <!-- Tarjeta de Inversión Seleccionada -->
-        <div class="investment-card">
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-grid">
           <div>
-            <div class="inv-label" data-i18n="inv_label">INVERSIÓN POR SESIÓN TERAPÉUTICA</div>
-            <div class="inv-amount" id="invAmount">S/. 150.00</div>
-            <div class="inv-sub" id="invSub">Terapia Individual (60 min · Psic. Fátima Escudero)</div>
+            <h4>@YourSafePlace.pe</h4>
+            <p data-i18n="ft_desc">
+              Práctica clínica privada de la Psic. Fátima Escudero. Atención
+              clínica especializada en Lima, Perú.
+            </p>
+            <div class="footer-social-group" aria-label="Redes sociales">
+              <a
+                href="https://wa.me/51924368333"
+                target="_blank"
+                rel="noopener"
+                class="footer-social-btn"
+                aria-label="WhatsApp"
+                title="WhatsApp"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M12.03 2C6.5 2 2 6.5 2 12.03c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.33a9.98 9.98 0 0 0 4.94 1.3h.01c5.52 0 10.02-4.5 10.02-10.03C22.06 6.5 17.56 2 12.03 2zm5.84 14.22c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/yoursafeplace.pe/"
+                target="_blank"
+                rel="noopener"
+                class="footer-social-btn"
+                aria-label="Instagram"
+                title="Instagram"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5zm9.2 1.45a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/>
+                </svg>
+              </a>
+              <a
+                href="https://www.tiktok.com/@yoursafeplace.pe"
+                target="_blank"
+                rel="noopener"
+                class="footer-social-btn"
+                aria-label="TikTok"
+                title="TikTok"
+              >
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.4a6.33 6.33 0 0 0-.86-.06A6.34 6.34 0 0 0 3 15.68a6.34 6.34 0 0 0 10.86 4.43c1.21-1.22 1.89-2.87 1.89-4.59V8.81a8.25 8.25 0 0 0 4.84 1.56V6.93c-.34 0-.67-.08-1-.24z"/>
+                </svg>
+              </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61594015094310"
+                target="_blank"
+                rel="noopener"
+                class="footer-social-btn"
+                aria-label="Facebook"
+                title="Facebook"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.56c0-.93.26-1.56 1.59-1.56h1.7V4.14c-.3-.04-1.3-.14-2.48-.14-2.45 0-4.13 1.5-4.13 4.24v2.36H7.4v3.2h2.78V22h3.32z"/>
+                </svg>
+              </a>
+            </div>
           </div>
-          <div class="dynamic-badge" id="dynamicBadge">
-            🏢 <span id="badgeModality">Presencial (Lima)</span><br>
-            <small id="badgeDateTime">Selecciona fecha y hora</small>
+          <div>
+            <h4 data-i18n="ft_contact">Contacto</h4>
+            <p>📱 +51 924 368 333</p>
+            <p>
+              📍
+              <span data-i18n="ft_location"
+                >Práctica clínica privada en mi consultorio privado; la
+                ubicación exacta se facilita al formalizar la reserva para
+                resguardar la confidencialidad</span
+              >
+            </p>
+          </div>
+          <div>
+            <h4 data-i18n="ft_hours">Horario de Atención</h4>
+            <p data-i18n="ft_schedule">Lunes a Viernes: 10:00 AM – 8:00 PM</p>
+            <p data-i18n="ft_weekend">Sábados y Domingos: Cerrado</p>
           </div>
         </div>
-
-        <!-- Cuentas Bancarias Autorizadas -->
-        <div class="accounts-subheading" data-i18n="acc_title">
-          💳 Cuentas de pago autorizadas para sesión terapéutica:
+        <div class="footer-bottom">
+          <p>
+            © 2026 Your Safe Place · Psic. Fátima Escudero ·
+            <span data-i18n="ft_rights">Todos los derechos reservados</span>
+          </p>
         </div>
-        <div class="accounts-grid" id="accountsGrid">
-          <!-- Populated by JS -->
-        </div>
+      </div>
+    </footer>
 
-        <!-- Voucher Upload Box -->
-        <div class="voucher-upload-card">
-          <h4 data-i18n="vch_title">📎 Adjuntar Fotografía o Captura del Pago *</h4>
-          <p data-i18n="vch_desc">Sube el comprobante de abono para que Fátima lo verifique y valide tu cita.</p>
-
-          <div class="voucher-btn-row">
-            <button type="button" class="btn btn-secondary" id="btnSelectVoucher">
-              📁 <span data-i18n="btn_upload">Seleccionar archivo de pago</span>
-            </button>
-            <input type="file" id="pVoucher" accept=".jpg,.jpeg,.png,.webp" style="display:none">
-            <span class="voucher-status-pill" id="voucherStatusText" data-i18n="vch_empty">Sin adjuntar</span>
-          </div>
-        </div>
-
-        <!-- Big CTA WhatsApp Button -->
-        <button type="button" class="wa-submit-btn" id="btnSubmitWhatsApp" disabled>
-          📱 <span data-i18n="btn_submit_wa">Solicitar Cita &amp; Enviar Comprobante por WhatsApp</span>
-        </button>
-        <p class="wa-disclaimer" id="waDisclaimer" data-i18n="wa_disclaimer">
-          * Para habilitar el envío, debes adjuntar primero la foto o captura de tu comprobante de abono arriba.<br>
-          Atención estrictamente confidencial bajo secreto profesional.
+    <!-- MODAL DE CONFIRMACIÓN -->
+    <div class="modal-overlay" id="confirmModal">
+      <div class="modal">
+        <h2 data-i18n="modal_title">🌿 ¡Solicitud Generada!</h2>
+        <p class="modal-subtitle" data-i18n="modal_desc">
+          Tu código de solicitud es:
         </p>
-
+        <div class="code-display" id="modalCode">#YSP-0000</div>
+        <p
+          style="
+            text-align: center;
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 20px;
+          "
+          data-i18n="modal_inst"
+        >
+          Al hacer clic se abrirá WhatsApp con los detalles de tu solicitud.
+          Adjunta la captura de tu comprobante en el chat para que Fátima
+          confirme tu cita.
+        </p>
+        <button
+          type="button"
+          class="btn btn-wa btn-block btn-lg"
+          id="modalWhatsApp"
+        >
+          💬 <span data-i18n="modal_wa_btn">Abrir WhatsApp y Enviar</span>
+        </button>
+        <button
+          type="button"
+          class="btn btn-secondary btn-block mt-2"
+          id="modalClose"
+          data-i18n="modal_close"
+          style="margin-top: 12px"
+        >
+          Cerrar
+        </button>
       </div>
     </div>
-  </section>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <h4>YourSafePlace.pe</h4>
-          <p data-i18n="ft_desc">Práctica clínica privada de la Psic. Fátima Escudero. Atención clínica especializada en
-            Lima, Perú.</p>
-        </div>
-        <div>
-          <h4 data-i18n="ft_contact">Contacto</h4>
-          <p>📱 +51 924 368 333</p>
-          <p>📍 <span data-i18n="ft_location">Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad</span></p>
-        </div>
-        <div>
-          <h4 data-i18n="ft_hours">Horario de Atención</h4>
-          <p data-i18n="ft_schedule">Lunes a Viernes: 10:00 AM – 8:00 PM</p>
-          <p data-i18n="ft_weekend">Sábados y Domingos: Cerrado</p>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2026 Your Safe Place · Psic. Fátima Escudero · <span data-i18n="ft_rights">Todos los derechos
-            reservados</span></p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- MODAL DE CONFIRMACIÓN -->
-  <div class="modal-overlay" id="confirmModal">
-    <div class="modal">
-      <h2 data-i18n="modal_title">🌿 ¡Solicitud Generada!</h2>
-      <p class="modal-subtitle" data-i18n="modal_desc">Tu código de solicitud es:</p>
-      <div class="code-display" id="modalCode">#YSP-0000</div>
-      <p style="text-align:center;font-size:13px;color:var(--muted);margin-bottom:20px;" data-i18n="modal_inst">
-        Al hacer clic se abrirá WhatsApp con los detalles de tu solicitud. Adjunta la captura de tu comprobante en el
-        chat para que Fátima confirme tu cita.
-      </p>
-      <button type="button" class="btn btn-wa btn-block btn-lg" id="modalWhatsApp">
-        💬 <span data-i18n="modal_wa_btn">Abrir WhatsApp y Enviar</span>
-      </button>
-      <button type="button" class="btn btn-secondary btn-block mt-2" id="modalClose" data-i18n="modal_close"
-        style="margin-top:12px;">
-        Cerrar
-      </button>
-    </div>
-  </div>
-
-  <script src="app.js"></script>
-</body>
-
+    <script src="app.js"></script>
+  </body>
 </html>
