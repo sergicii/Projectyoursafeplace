@@ -10,6 +10,7 @@ const I18N = {
   currentLang: "es",
   strings: {
     es: {
+<<<<<<< HEAD
       nav_about: "Sobre Mí",
       nav_booking: "Agendar Cita",
       hero_label: "Psicóloga Clínica · Lima, Perú",
@@ -30,6 +31,23 @@ const I18N = {
         "👆 Selecciona tu país arriba para ver las modalidades, terapias y tarifas disponibles.",
       lima_tz_notice:
         "ℹ️ Los horarios que ves están adaptados a tu zona horaria local. Para la psicóloga, tu cita se registrará en su zona horaria oficial de Perú (GMT-5).",
+=======
+      nav_about: 'Sobre Mí',
+      nav_booking: 'Agendar Cita',
+      hero_label: 'Psicóloga Clínica · Lima, Perú',
+      hero_title: 'Tu espacio seguro para ',
+      hero_highlight: 'sanar',
+      pres_subtitle: 'Psic. Fátima Escudero · Especialista en TCC, Terapia de Pareja y Familia',
+      pres_bio: 'Te acompaño en un proceso terapéutico basado en evidencia, con calidez humana y sin juicios. Práctica clínica privada en mi consultorio privado; la ubicación exacta se facilita al formalizar la reserva para resguardar la confidencialidad, o modalidad virtual por videollamada para todo el Perú y el extranjero.',
+      pres_services_summary: '💡 <strong>Servicios disponibles:</strong> Sesiones de 60 minutos individuales (S/. 150) y de pareja (S/. 180), además de packs terapéuticos individuales con tarifa reducida.',
+      hero_cta: '📅 Agenda tu Sesión',
+      country_question: '🌎 ¿Desde qué país nos consultas?',
+      country_placeholder: '-- Selecciona tu país --',
+      country_peru: '🇵🇪 Perú',
+      country_foreign: '🌍 Extranjero',
+      step1_prompt_country: '👆 Selecciona tu país arriba para ver las modalidades, terapias y tarifas disponibles.',
+      lima_tz_notice: 'ℹ️ Los horarios mostrados para agendar corresponden a la hora oficial de Lima, Perú (GMT-5).',
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
       bio_areas: [
         "Trastorno Límite de la Personalidad (TLP)",
         "Ansiedad · Depresión · Bipolaridad",
@@ -171,6 +189,7 @@ const I18N = {
       ],
     },
     en: {
+<<<<<<< HEAD
       nav_about: "About Me",
       nav_booking: "Book Session",
       hero_label: "Clinical Psychologist · Lima, Peru",
@@ -191,6 +210,23 @@ const I18N = {
         "👆 Select your country above to view available session modes, therapies, and pricing.",
       lima_tz_notice:
         "ℹ️ The times shown are converted to your local time zone. For the psychologist, your appointment will be recorded in her official Peru time zone (GMT-5).",
+=======
+      nav_about: 'About Me',
+      nav_booking: 'Book Session',
+      hero_label: 'Clinical Psychologist · Lima, Peru',
+      hero_title: 'Your safe place to ',
+      hero_highlight: 'heal',
+      pres_subtitle: 'Psic. Fátima Escudero · Specialist in CBT, Couples & Family Therapy',
+      pres_bio: 'Evidence-based therapeutic support delivered with empathy and zero judgment. Private clinical practice in my private office; the exact location is provided upon booking confirmation to protect confidentiality, or online video sessions worldwide.',
+      pres_services_summary: '💡 <strong>Available Services:</strong> 60-minute individual ($60 USD) and couples ($80 USD) psychotherapy sessions.',
+      hero_cta: '📅 Book Your Session',
+      country_question: '🌎 Which country are you contacting us from?',
+      country_placeholder: '-- Select your country --',
+      country_peru: '🇵🇪 Peru',
+      country_foreign: '🌍 Abroad',
+      step1_prompt_country: '👆 Select your country above to view available session modes, therapies, and pricing.',
+      lima_tz_notice: 'ℹ️ The booking times displayed correspond to official Lima, Peru time (GMT-5).',
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
       bio_areas: [
         "Borderline Personality Disorder (BPD)",
         "Anxiety · Depression · Bipolarity",
@@ -299,6 +335,7 @@ const I18N = {
         },
       ],
       payment_methods: [
+<<<<<<< HEAD
         {
           name: "Yape",
           logo: "assets/logo-yape.jpg",
@@ -322,6 +359,13 @@ const I18N = {
         },
       ],
     },
+=======
+        { name: 'Yape', logo: 'assets/logo-yape.jpg', number: '960741317', extra: 'Solo se acepta pago en Yape · Holder: Fátima Escudero', copyable: true },
+        { name: 'BCP Soles', logo: 'assets/logo-bcp.png', number: '19473121367065', extra: 'CCI: 00219417312136706595', copyable: true },
+        { name: 'BBVA Soles', logo: 'assets/logo-bbva.png', number: '0011-0814-0237429708', extra: 'CCI: 01181400023742970819', copyable: true }
+      ]
+    }
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
   },
 
   t(key) {
@@ -348,11 +392,16 @@ const I18N = {
     });
 
     // Keep pack4 out when Extranjero is selected
+<<<<<<< HEAD
     if (
       getActiveCountry() === "extranjero" &&
       bookingState.service === "pack4"
     ) {
       bookingState.service = "individual";
+=======
+    if (getActiveCountry() === 'extranjero' && bookingState.service === 'pack4') {
+      bookingState.service = 'individual';
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
       bookingState.packSessions = [null, null, null, null];
       bookingState.currentPackTab = 0;
     }
@@ -572,6 +621,7 @@ function formatDateLong(dateStr, lang) {
 }
 
 const CLINICAL_HOURS = [
+<<<<<<< HEAD
   "10:00 AM",
   "11:00 AM",
   "12:00 PM",
@@ -583,6 +633,19 @@ const CLINICAL_HOURS = [
   "06:00 PM",
   "07:00 PM",
   "08:00 PM",
+=======
+  '10:00 AM',
+  '11:00 AM',
+  '12:00 PM',
+  '01:00 PM',
+  '02:00 PM',
+  '03:00 PM',
+  '04:00 PM',
+  '05:00 PM',
+  '06:00 PM',
+  '07:00 PM',
+  '08:00 PM'
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
 ];
 
 function slotToMinutes(slot) {
@@ -775,11 +838,16 @@ function formatSlotForCountry(dateStr, limaSlot) {
 
 // --- Country Helpers ---
 function getActiveCountry() {
+<<<<<<< HEAD
   return document.getElementById("paisConsulta")?.value || "";
+=======
+  return document.getElementById('paisConsulta')?.value || '';
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
 }
 
 function getServicesForCountry() {
   const country = getActiveCountry();
+<<<<<<< HEAD
   const isEN = I18N.currentLang === "en";
   if (country === "extranjero") {
     return isEN
@@ -814,10 +882,23 @@ function getServicesForCountry() {
             currency: "$",
             period: "Sesión de 60 minutos",
           },
+=======
+  const isEN = I18N.currentLang === 'en';
+  if (country === 'extranjero') {
+    return isEN
+      ? [
+          { id: 'individual', name: 'Individual Therapy', price: 60.00, currency: '$', period: '60-minute session' },
+          { id: 'pareja', name: 'Couples Therapy', price: 80.00, currency: '$', period: '60-minute session' }
+        ]
+      : [
+          { id: 'individual', name: 'Terapia Individual', price: 60.00, currency: '$', period: 'Sesión de 60 minutos' },
+          { id: 'pareja', name: 'Terapia de Pareja', price: 80.00, currency: '$', period: 'Sesión de 60 minutos' }
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
         ];
   }
   return isEN
     ? [
+<<<<<<< HEAD
         {
           id: "individual",
           name: "Individual Therapy",
@@ -864,11 +945,22 @@ function getServicesForCountry() {
           period: "4 sesiones de 60 min (Ahorro S/. 100)",
           warm: true,
         },
+=======
+        { id: 'individual', name: 'Individual Therapy', price: 150.00, currency: 'S/.', period: '60-minute session' },
+        { id: 'pareja', name: 'Couples Therapy', price: 180.00, currency: 'S/.', period: '60-minute session' },
+        { id: 'pack4', name: '4 Individual Sessions Pack', price: 500.00, currency: 'S/.', period: '4 sessions of 60 min (Save S/. 100)', warm: true }
+      ]
+    : [
+        { id: 'individual', name: 'Terapia Individual', price: 150.00, currency: 'S/.', period: 'Sesión de 60 minutos' },
+        { id: 'pareja', name: 'Terapia de Pareja', price: 180.00, currency: 'S/.', period: 'Sesión de 60 minutos' },
+        { id: 'pack4', name: 'Pack 4 Sesiones Individuales', price: 500.00, currency: 'S/.', period: '4 sesiones de 60 min (Ahorro S/. 100)', warm: true }
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
       ];
 }
 
 function getPaymentMethodsForCountry() {
   const country = getActiveCountry();
+<<<<<<< HEAD
   if (country === "extranjero") {
     return [
       {
@@ -881,10 +973,25 @@ function getPaymentMethodsForCountry() {
     ];
   }
   return I18N.t("payment_methods");
+=======
+  if (country === 'extranjero') {
+    return [
+      {
+        name: 'PayPal',
+        logo: 'assets/logo-paypal.png',
+        number: 'https://paypal.me/fatimaescudero',
+        extra: '@fatimaescudero · Pago internacional',
+        copyable: true
+      }
+    ];
+  }
+  return I18N.t('payment_methods');
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
 }
 
 // --- Country & Local Timezone Widget ---
 function initCountryAndTimezoneWidget() {
+<<<<<<< HEAD
   const paisSelect = document.getElementById("paisConsulta");
   const infoZona = document.getElementById("infoZonaActual");
   const limaNotice = document.getElementById("limaTimezoneNotice");
@@ -893,6 +1000,16 @@ function initCountryAndTimezoneWidget() {
   const modalityGrid = document.getElementById("modalityGrid");
   const modPresencial = document.getElementById("modPresencial");
   const modVirtual = document.getElementById("modVirtual");
+=======
+  const paisSelect = document.getElementById('paisConsulta');
+  const infoZona = document.getElementById('infoZonaActual');
+  const limaNotice = document.getElementById('limaTimezoneNotice');
+  const step1Options = document.getElementById('step1OptionsContainer');
+  const step1Prompt = document.getElementById('step1Prompt');
+  const modalityGrid = document.getElementById('modalityGrid');
+  const modPresencial = document.getElementById('modPresencial');
+  const modVirtual = document.getElementById('modVirtual');
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
   if (!paisSelect) return;
 
   const zonaNavegador =
@@ -900,11 +1017,19 @@ function initCountryAndTimezoneWidget() {
 
   function updateCountryState() {
     const country = paisSelect.value;
+<<<<<<< HEAD
     const hasCountry = country === "peru" || country === "extranjero";
     const esExtranjero = country === "extranjero";
 
     if (step1Options) step1Options.classList.toggle("hidden", !hasCountry);
     if (step1Prompt) step1Prompt.classList.toggle("hidden", hasCountry);
+=======
+    const hasCountry = country === 'peru' || country === 'extranjero';
+    const esExtranjero = country === 'extranjero';
+
+    if (step1Options) step1Options.classList.toggle('hidden', !hasCountry);
+    if (step1Prompt) step1Prompt.classList.toggle('hidden', hasCountry);
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
 
     if (limaNotice) {
       limaNotice.classList.toggle("hidden", !esExtranjero);
@@ -912,17 +1037,26 @@ function initCountryAndTimezoneWidget() {
 
     if (infoZona) {
       if (!hasCountry) {
+<<<<<<< HEAD
         infoZona.textContent = "";
       } else if (esExtranjero) {
         infoZona.textContent = `Horarios del calendario ajustados a tu hora local (${zonaNavegador.replace("_", " ")})`;
       } else {
         infoZona.textContent =
           "Mostrando horarios en hora oficial de Perú (Lima · GMT-5)";
+=======
+        infoZona.textContent = '';
+      } else if (esExtranjero) {
+        infoZona.textContent = `Horarios del calendario ajustados a tu hora local (${zonaNavegador.replace('_', ' ')})`;
+      } else {
+        infoZona.textContent = 'Mostrando horarios en hora oficial de Perú (Lima · GMT-5)';
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
       }
     }
 
     // Modality visibility based on country
     if (esExtranjero) {
+<<<<<<< HEAD
       modPresencial?.classList.add("hidden");
       modalityGrid?.classList.add("cols-1");
       modPresencial?.classList.remove("selected");
@@ -936,6 +1070,21 @@ function initCountryAndTimezoneWidget() {
     } else if (country === "peru") {
       modPresencial?.classList.remove("hidden");
       modalityGrid?.classList.remove("cols-1");
+=======
+      modPresencial?.classList.add('hidden');
+      modalityGrid?.classList.add('cols-1');
+      modPresencial?.classList.remove('selected');
+      modVirtual?.classList.add('selected');
+      bookingState.modality = 'virtual';
+      if (bookingState.service === 'pack4') {
+        bookingState.service = 'individual';
+        bookingState.packSessions = [null, null, null, null];
+        bookingState.currentPackTab = 0;
+      }
+    } else if (country === 'peru') {
+      modPresencial?.classList.remove('hidden');
+      modalityGrid?.classList.remove('cols-1');
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
     }
 
     renderTherapyOptions();
@@ -944,7 +1093,11 @@ function initCountryAndTimezoneWidget() {
     updateInvestmentCard();
   }
 
+<<<<<<< HEAD
   paisSelect.addEventListener("change", updateCountryState);
+=======
+  paisSelect.addEventListener('change', updateCountryState);
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
   updateCountryState();
 }
 
@@ -984,6 +1137,7 @@ function renderTherapyOptions() {
   if (!grid) return;
   const country = getActiveCountry();
   if (!country) {
+<<<<<<< HEAD
     grid.innerHTML = "";
     return;
   }
@@ -1002,6 +1156,23 @@ function renderTherapyOptions() {
       ]
         .filter(Boolean)
         .join(" ");
+=======
+    grid.innerHTML = '';
+    return;
+  }
+  const services = getServicesForCountry();
+  const isExtranjero = country === 'extranjero';
+
+  grid.className = 'therapy-grid' + (isExtranjero ? ' cols-2' : '');
+  grid.innerHTML = services.map(s => {
+    const isSelected = bookingState.service === s.id;
+    const isWarm = !!s.warm;
+    const classes = [
+      'therapy-card',
+      isSelected ? 'selected' : '',
+      isWarm ? 'warm-highlight' : ''
+    ].filter(Boolean).join(' ');
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
 
       return `
       <div class="${classes}" data-service="${s.id}">
@@ -1347,6 +1518,7 @@ function updateInvestmentCard() {
 
   const country = getActiveCountry();
   if (!country) {
+<<<<<<< HEAD
     invAmount.textContent = "—";
     invSub.textContent =
       I18N.currentLang === "en"
@@ -1354,12 +1526,24 @@ function updateInvestmentCard() {
         : "Selecciona tu país en el Paso 1 para ver la tarifa de la sesión";
     if (badgeModality) badgeModality.textContent = "—";
     if (badgeDateTime) badgeDateTime.textContent = "—";
+=======
+    invAmount.textContent = '—';
+    invSub.textContent = I18N.currentLang === 'en'
+      ? 'Select your country in Step 1 to see session pricing'
+      : 'Selecciona tu país en el Paso 1 para ver la tarifa de la sesión';
+    if (badgeModality) badgeModality.textContent = '—';
+    if (badgeDateTime) badgeDateTime.textContent = '—';
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
     return;
   }
 
   const services = getServicesForCountry();
+<<<<<<< HEAD
   const srv =
     services.find((s) => s.id === bookingState.service) || services[0];
+=======
+  const srv = services.find(s => s.id === bookingState.service) || services[0];
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
 
   invAmount.textContent = `${srv.currency} ${srv.price.toFixed(2)}`;
   invSub.textContent = `${srv.name} (${srv.period} · Psic. Fátima Escudero)`;
@@ -1394,7 +1578,11 @@ function renderPaymentAccounts() {
   if (!grid) return;
   const country = getActiveCountry();
   if (!country) {
+<<<<<<< HEAD
     grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:18px;background:var(--bg);border:1px dashed var(--border);border-radius:var(--radius-lg);color:var(--muted);font-size:13px;">${escapeHTML(I18N.currentLang === "en" ? "Select your country in Step 1 to view available payment accounts." : "Selecciona tu país en el Paso 1 para ver las cuentas de pago autorizadas.")}</div>`;
+=======
+    grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:18px;background:var(--bg);border:1px dashed var(--border);border-radius:var(--radius-lg);color:var(--muted);font-size:13px;">${escapeHTML(I18N.currentLang === 'en' ? 'Select your country in Step 1 to view available payment accounts.' : 'Selecciona tu país en el Paso 1 para ver las cuentas de pago autorizadas.')}</div>`;
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
     return;
   }
   const methods = getPaymentMethodsForCountry();
@@ -1587,12 +1775,23 @@ function initWhatsAppSubmit() {
 
   submitBtn.onclick = () => {
     if (!getActiveCountry()) {
+<<<<<<< HEAD
       alert(
         I18N.currentLang === "en"
           ? "Please select your country in Step 1."
           : "Por favor selecciona tu país en el Paso 1.",
       );
       document.getElementById("paisConsulta")?.focus();
+=======
+      alert(I18N.currentLang === 'en' ? 'Please select your country in Step 1.' : 'Por favor selecciona tu país en el Paso 1.');
+      document.getElementById('paisConsulta')?.focus();
+      return;
+    }
+
+    if (!validatePatientForm()) {
+      alert(I18N.currentLang === 'es' ? 'Por favor completa correctamente tus datos personales en el Paso 3.' : 'Please fill in your contact information in Step 3 correctly.');
+      document.getElementById('pName')?.focus();
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
       return;
     }
 
@@ -1650,6 +1849,7 @@ function initWhatsAppSubmit() {
     // Build Record
     const code = generateCode();
     const services = getServicesForCountry();
+<<<<<<< HEAD
     const srv =
       services.find((s) => s.id === bookingState.service) || services[0];
     const name = document.getElementById("pName").value.trim();
@@ -1660,6 +1860,14 @@ function initWhatsAppSubmit() {
       bookingState.modality === "presencial"
         ? "Presencial (Lima)"
         : "Virtual (Meet / Zoom)";
+=======
+    const srv = services.find(s => s.id === bookingState.service) || services[0];
+    const name = document.getElementById('pName').value.trim();
+    const dni = document.getElementById('pDNI').value.trim();
+    const wa = document.getElementById('pWhatsApp').value.trim();
+    const email = document.getElementById('pEmail').value.trim();
+    const modalityLabel = bookingState.modality === 'presencial' ? 'Presencial (Lima)' : 'Virtual (Meet / Zoom)';
+>>>>>>> 8907e5d1b02d16818962eacdc3ff66bc0b9fbac1
 
     const appt = {
       code,
