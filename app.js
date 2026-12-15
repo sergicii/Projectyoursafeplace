@@ -738,18 +738,52 @@ let visitorTimeZone =
   Intl.DateTimeFormat().resolvedOptions().timeZone || "America/Lima";
 let ipTzChecked = false;
 
-async function detectVisitorTimeZoneByIP(onDetected) {
-  if (ipTzChecked) return;
+const COUNTRY_TZ_FALLBACK = {
+  JP: "Asia/Tokyo",
+  ES: "Europe/Madrid",
+  US: "America/New_York",
+  GB: "Europe/London",
+  FR: "Europe/Paris",
+  DE: "Europe/Berlin",
+  IT: "Europe/Rome",
+  PT: "Europe/Lisbon",
+  CA: "America/Toronto",
+  MX: "America/Mexico_City",
+  CO: "America/Bogota",
+  EC: "America/Guayaquil",
+  CL: "America/Santiago",
+  AR: "America/Argentina/Buenos_Aires",
+  BR: "America/Sao_Paulo",
+  UY: "America/Montevideo",
+  PY: "America/Asuncion",
+  BO: "America/La_Paz",
+  VE: "America/Caracas",
+  AU: "Australia/Sydney",
+  KR: "Asia/Seoul",
+  CN: "Asia/Shanghai",
+  IN: "Asia/Kolkata",
+  PE: "America/Lima",
+};
+
+async function detectVisitorTimeZoneByIP(onDetected, forceRefresh = false) {
+  if (ipTzChecked && !forceRefresh) return;
   ipTzChecked = true;
 
   const browserTz =
     Intl.DateTimeFormat().resolvedOptions().timeZone || "America/Lima";
-  const applyTz = (tz) => {
-    if (tz && typeof tz === "string") {
+
+  const applyTz = (tz, countryCode) => {
+    let resolved = tz;
+    if ((!resolved || typeof resolved !== "string") && countryCode) {
+      resolved = COUNTRY_TZ_FALLBACK[String(countryCode).toUpperCase()];
+    }
+    if (resolved && typeof resolved === "string") {
       try {
-        new Intl.DateTimeFormat("es-ES", { timeZone: tz }).format(new Date());
-        if (tz !== visitorTimeZone) {
-          visitorTimeZone = tz;
+        new Intl.DateTimeFormat("es-ES", { timeZone: resolved }).format(
+          new Date(),
+        );
+        if (resolved !== visitorTimeZone) {
+          visitorTimeZone = resolved;
           if (typeof onDetected === "function") onDetected();
         }
         return true;
@@ -761,20 +795,36 @@ async function detectVisitorTimeZoneByIP(onDetected) {
   };
 
   try {
-    const res = await fetch("https://get.geojs.io/v1/ip/geo.json", {
-      cache: "no-store",
-    });
+    const res = await fetch(
+      `https://get.geojs.io/v1/ip/geo.json?_=${Date.now()}`,
+      { cache: "no-store" },
+    );
     if (res.ok) {
       const data = await res.json();
-      if (applyTz(data?.timezone)) return;
+      if (applyTz(data?.timezone, data?.country_code)) return;
     }
   } catch {}
 
   try {
-    const res2 = await fetch("https://ipapi.co/json/", { cache: "no-store" });
+    const res2 = await fetch(
+      `https://freeipapi.com/api/json?_=${Date.now()}`,
+      { cache: "no-store" },
+    );
     if (res2.ok) {
       const data2 = await res2.json();
-      if (applyTz(data2?.timezone)) return;
+      const tz2 =
+        Array.isArray(data2?.timeZones) && data2.timeZones[0]
+          ? data2.timeZones[0]
+          : data2?.timeZone;
+      if (applyTz(tz2, data2?.countryCode)) return;
+    }
+  } catch {}
+
+  try {
+    const res3 = await fetch("https://ipapi.co/json/", { cache: "no-store" });
+    if (res3.ok) {
+      const data3 = await res3.json();
+      if (applyTz(data3?.timezone, data3?.country_code)) return;
     }
   } catch {}
 
@@ -1006,7 +1056,7 @@ function initCountryAndTimezoneWidget() {
         if (paisSelect.value === "extranjero") {
           updateCountryState();
         }
-      });
+      }, true);
     }
     updateCountryState();
   });
