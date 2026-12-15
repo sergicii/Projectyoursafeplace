@@ -733,25 +733,74 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
-// Helper: convert a Lima slot (e.g. '10:00 AM' on '2026-12-03') to browser local time when Extranjero is active
+// Visitor timezone (supports both OS/browser timezone and IP/VPN geolocation)
+let visitorTimeZone =
+  Intl.DateTimeFormat().resolvedOptions().timeZone || "America/Lima";
+let ipTzChecked = false;
+
+async function detectVisitorTimeZoneByIP(onDetected) {
+  if (ipTzChecked) return;
+  ipTzChecked = true;
+
+  const browserTz =
+    Intl.DateTimeFormat().resolvedOptions().timeZone || "America/Lima";
+  const applyTz = (tz) => {
+    if (tz && typeof tz === "string") {
+      try {
+        new Intl.DateTimeFormat("es-ES", { timeZone: tz }).format(new Date());
+        if (tz !== visitorTimeZone) {
+          visitorTimeZone = tz;
+          if (typeof onDetected === "function") onDetected();
+        }
+        return true;
+      } catch {
+        return false;
+      }
+    }
+    return false;
+  };
+
+  try {
+    const res = await fetch("https://get.geojs.io/v1/ip/geo.json", {
+      cache: "no-store",
+    });
+    if (res.ok) {
+      const data = await res.json();
+      if (applyTz(data?.timezone)) return;
+    }
+  } catch {}
+
+  try {
+    const res2 = await fetch("https://ipapi.co/json/", { cache: "no-store" });
+    if (res2.ok) {
+      const data2 = await res2.json();
+      if (applyTz(data2?.timezone)) return;
+    }
+  } catch {}
+
+  if (browserTz !== "America/Lima") {
+    applyTz(browserTz);
+  }
+}
+
+// Helper: convert a Lima slot (e.g. '10:00 AM' on '2026-12-15') to visitor timezone when Extranjero is active
 function formatSlotForCountry(dateStr, limaSlot) {
   const paisSelect = document.getElementById("paisConsulta");
   if (!paisSelect || paisSelect.value !== "extranjero") {
     return limaSlot;
   }
-  const zonaNavegador =
-    Intl.DateTimeFormat().resolvedOptions().timeZone || "America/Lima";
+  const zonaDestino = visitorTimeZone || "America/Lima";
   const [time, ampm] = limaSlot.split(" ");
   let [h, m] = time.split(":").map(Number);
   if (ampm === "PM" && h !== 12) h += 12;
   if (ampm === "AM" && h === 12) h = 0;
   const hh = String(h).padStart(2, "0");
   const mm = String(m).padStart(2, "0");
-  const refDate = dateStr || dateKey(new Date());
+  const refDate = dateStr || getLimaNowParts().dateKey;
   const fechaLima = new Date(`${refDate}T${hh}:${mm}:00-05:00`);
   const locale = I18N.currentLang === "en" ? "en-US" : "es-ES";
   const horaLocal = fechaLima.toLocaleTimeString(locale, {
-    timeZone: zonaNavegador,
+    timeZone: zonaDestino,
     hour: "2-digit",
     minute: "2-digit",
     hour12: true,
@@ -760,7 +809,7 @@ function formatSlotForCountry(dateStr, limaSlot) {
     timeZone: "America/Lima",
   });
   const diaDestino = fechaLima.toLocaleDateString("en-CA", {
-    timeZone: zonaNavegador,
+    timeZone: zonaDestino,
   });
   let nextDayTag = "";
   if (diaDestino > diaLima) {
@@ -914,7 +963,7 @@ function initCountryAndTimezoneWidget() {
       if (!hasCountry) {
         infoZona.textContent = "";
       } else if (esExtranjero) {
-        infoZona.textContent = `Horarios del calendario ajustados a tu hora local (${zonaNavegador.replace("_", " ")})`;
+        infoZona.textContent = `Horarios del calendario ajustados a tu ubicación (${visitorTimeZone.replace("_", " ")})`;
       } else {
         infoZona.textContent =
           "Mostrando horarios en hora oficial de Perú (Lima · GMT-5)";
@@ -944,7 +993,23 @@ function initCountryAndTimezoneWidget() {
     updateInvestmentCard();
   }
 
-  paisSelect.addEventListener("change", updateCountryState);
+  // Detect real IP/VPN timezone automatically
+  detectVisitorTimeZoneByIP(() => {
+    if (paisSelect.value === "extranjero") {
+      updateCountryState();
+    }
+  });
+
+  paisSelect.addEventListener("change", () => {
+    if (paisSelect.value === "extranjero") {
+      detectVisitorTimeZoneByIP(() => {
+        if (paisSelect.value === "extranjero") {
+          updateCountryState();
+        }
+      });
+    }
+    updateCountryState();
+  });
   updateCountryState();
 }
 
