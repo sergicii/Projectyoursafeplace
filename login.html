@@ -7,7 +7,14 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Panel de Control · Your Safe Place</title>
   <link rel="icon" href="assets/logo-fatima.jpg" type="image/jpeg">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="apple-touch-icon" href="assets/logo-fatima.jpg">
+  <link rel="manifest" href="manifest-admin.json">
+  <meta name="theme-color" content="#0C4A6E">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Panel YSP">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 
 <body style="background:var(--bg)">
@@ -24,7 +31,19 @@
         </div>
         <div class="form-group">
           <label for="loginPass">Contraseña</label>
-          <input type="password" id="loginPass" required autocomplete="current-password" placeholder="••••••••••••">
+          <div class="password-wrapper">
+            <input type="password" id="loginPass" required autocomplete="current-password" placeholder="••••••••••••">
+            <button type="button" class="toggle-pass-btn" id="togglePassword" aria-label="Mostrar u ocultar contraseña" title="Ver contraseña">
+              <svg id="eyeOpenIcon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <svg id="eyeClosedIcon" class="hidden" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+                <line x1="1" y1="1" x2="23" y2="23"></line>
+              </svg>
+            </button>
+          </div>
         </div>
         <button type="submit" class="btn btn-primary btn-block btn-lg mt-2">Iniciar Sesión</button>
       </form>
@@ -34,6 +53,20 @@
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       if (AppAuth.isAuthenticated()) { window.location.href = 'admin.html'; return }
+
+      const passInput = document.getElementById('loginPass');
+      const toggleBtn = document.getElementById('togglePassword');
+      const eyeOpen = document.getElementById('eyeOpenIcon');
+      const eyeClosed = document.getElementById('eyeClosedIcon');
+      if (toggleBtn && passInput) {
+        toggleBtn.addEventListener('click', () => {
+          const isPass = passInput.type === 'password';
+          passInput.type = isPass ? 'text' : 'password';
+          eyeOpen.classList.toggle('hidden', isPass);
+          eyeClosed.classList.toggle('hidden', !isPass);
+        });
+      }
+
       document.getElementById('loginForm').addEventListener('submit', async e => {
         e.preventDefault();
         const user = document.getElementById('loginUser').value.trim();
